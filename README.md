@@ -20,8 +20,8 @@ Live: https://fishmap.bagdeenterprises.in
 ## Run locally
 
 ```bash
-git clone https://github.com/ranjeetbagde/fishmap-india.git
-cd fishmap-india
+git clone https://github.com/ranjeetbagde/fishmap-explorer.git
+cd fishmap-explorer
 npm install
 cp .env.example .env.local
 # edit .env.local: set NEXT_PUBLIC_MAPTILER_API_KEY and AUTH_SECRET
