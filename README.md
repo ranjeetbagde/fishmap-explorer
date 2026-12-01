@@ -7,6 +7,12 @@ filters, place search and spot previews.
 
 Live: https://fishmap.bagdeenterprises.in
 
+## Screenshots
+
+![FishMap homepage on desktop](docs/screenshots/screenshot-desktop.png)
+
+![FishMap homepage on mobile](docs/screenshots/screenshot-mobile.png)
+
 ## Stack
 
 - Next.js 16 (App Router) + React 19 + TypeScript
