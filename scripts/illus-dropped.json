@@ -1,0 +1,825 @@
+[
+ "FISH-FW-000205",
+ "FISH-FW-000041",
+ {
+  "species_id": "FISH-FW-000008",
+  "scientific_name": "Acentrogobius griseus",
+  "common_name": "Grey goby",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Gobius griseus Ford 63.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000010",
+  "scientific_name": "Ailia coila",
+  "common_name": "Gangetic ailia Kajuli",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Archiv f\u00fcr Naturgeschichte (1905) (20337255761).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000012",
+  "scientific_name": "Alburnoides bipunctatus",
+  "common_name": "Lough chub",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Alburnoides_bipunctatus_sujt\u00e1sos_k\u00fcsz.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000013",
+  "scientific_name": "Alestes schoutedeni",
+  "common_name": "Schoutedeni's carp",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Brycinus schoutedeni.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000024",
+  "scientific_name": "Aspidoparia morar",
+  "common_name": "Aspidoparia Morari",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Aspidoparia morar Achilles 146.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000025",
+  "scientific_name": "Aspidoparia jaya",
+  "common_name": "Jaya",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Aspidoparia jaya (\u09aa\u09bf\u09af\u09bc\u09be\u09b2\u09bf) - DSC02525.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000026",
+  "scientific_name": "Aspidoparia microlepis",
+  "common_name": "Small-scaled barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Bronze age (Early) flint barb and tang arrowhead (FindID 764624).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000028",
+  "scientific_name": "Ambassis nama",
+  "common_name": "Nama glassy",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Ambassis nama Ford 14.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000030",
+  "scientific_name": "Apogon nigripinnis",
+  "common_name": "Blackfin cardinalfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Apogon nigripinnis Ford 16.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000035",
+  "scientific_name": "Aplocheilus dayi",
+  "common_name": "Day's killifish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Coast watch (1979) (20658975685).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000039",
+  "scientific_name": "Arius sona",
+  "common_name": "Sona sea catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Arius sona Mintern 105.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000040",
+  "scientific_name": "Amblypharyngodon atkinsonii",
+  "common_name": "Atkinson's carplet",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Amblypharyngodon atkinsonii Achilles 134.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000041",
+  "scientific_name": "Amblypharyngodon microlepis",
+  "common_name": "Barred carplet",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "AmblypharyngodonMola.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000047",
+  "scientific_name": "Barilius bendelisis",
+  "common_name": "Hamilton's barila",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius bendelisis Minten 148.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000049",
+  "scientific_name": "Barilius bakeri",
+  "common_name": "Baker's baril",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Anacortes Refinery 31911.JPG",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000051",
+  "scientific_name": "Barilius shacra",
+  "common_name": "Shacra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius shacra Mintern 148.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000052",
+  "scientific_name": "Barilius vagra",
+  "common_name": "Vagra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius vagra Mintern 148.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000053",
+  "scientific_name": "Barilius tileo",
+  "common_name": "Tileo",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius tileo Achilles 149.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000055",
+  "scientific_name": "Barilius bola",
+  "common_name": "Bola barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "FMIB 46668 Barilius Bola.jpeg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000059",
+  "scientific_name": "Barilius ponticulus",
+  "common_name": "Bridge barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barb Wire Bokeh (26421319758).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000061",
+  "scientific_name": "Barilius gatensis",
+  "common_name": "Ghats baril",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius gatensis Achilles 149.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000064",
+  "scientific_name": "Barilius fasciolatus",
+  "common_name": "Banded baril",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Escudo Her\u00e1ldico Apellido Botero.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000065",
+  "scientific_name": "Barbodes carnaticus",
+  "common_name": "Carnatic barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus carnaticus Mintern 137.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000073",
+  "scientific_name": "Barbus amphibius",
+  "common_name": "Amphibious barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus amphibius Mintern 142.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000074",
+  "scientific_name": "Barbus bata",
+  "common_name": "Bata",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Foto Bata.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000080",
+  "scientific_name": "Barbus sarana",
+  "common_name": "Olive barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus sarana Achilles 136.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000085",
+  "scientific_name": "Batasio tengana",
+  "common_name": "Tengana catfish Tengana",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Batasio tengana.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000090",
+  "scientific_name": "Colisa fasciata",
+  "common_name": "Banded gourami",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Colisa fasciata BLOCH.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000103",
+  "scientific_name": "Brachydanio roseopunctata",
+  "common_name": "Rose danio",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "WInd Rose Aguiar.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000104",
+  "scientific_name": "Chagunius chagunio",
+  "common_name": "Chagunius chagunio",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus chagunio Achilles 136.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000115",
+  "scientific_name": "Danio dangila",
+  "common_name": "Bengal danio Dangila",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Danio dangila Mintern 150.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000126",
+  "scientific_name": "Devario naganensis",
+  "common_name": "Naga danio",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Acosmeryx naga MHNT CUT 2010 0 95 Sa Pa, L\u00e0o Cai, Vi\u00eat Nam, male dorsal.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000134",
+  "scientific_name": "Batasio dayi",
+  "common_name": "Day's batasio",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Aquatic life (1920) (19560346249).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000140",
+  "scientific_name": "Channa stewartii",
+  "common_name": "Barred snakehead",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Channa stewartii.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000161",
+  "scientific_name": "Garra lamta",
+  "common_name": "Lamta garra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Discognathus lamta Achilles 123.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000164",
+  "scientific_name": "Garra ceylonensis",
+  "common_name": "Ceylon garra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "SL Sinharaja Forest asv2020-01 img06.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000165",
+  "scientific_name": "Garra gravelyi",
+  "common_name": "Gravely's garra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Filogenia astacidea.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000176",
+  "scientific_name": "Ompok malabaricus",
+  "common_name": "Malabar butter catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Callichrous malabaricus Mintern 111.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000179",
+  "scientific_name": "Labeo calbasu",
+  "common_name": "Kalbasu",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "FMIB 46670 Labeo Calbasu.jpeg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000182",
+  "scientific_name": "Labeo fimbriatus",
+  "common_name": "Fringed-lipped carp",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Varicorhinus bobree Sykes.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000183",
+  "scientific_name": "Labeo dyocheilus",
+  "common_name": "Dyocheilus",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo dyocheilus Achilles 130.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000185",
+  "scientific_name": "Labeo boggut",
+  "common_name": "Boggut",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo boggut Griesbach 128.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000186",
+  "scientific_name": "Labeo pangusia",
+  "common_name": "Pangusia",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo pangusia Achilles 131.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000187",
+  "scientific_name": "Labeo dero",
+  "common_name": "Dera",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Mii-dera Otsu Shiga pref01s5s4592.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000188",
+  "scientific_name": "Labeo angra",
+  "common_name": "Angra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo angra Griesbach 128.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000190",
+  "scientific_name": "Labeo kontius",
+  "common_name": "Kontius",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo kontius Griesbach 127.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000191",
+  "scientific_name": "Labeo nandina",
+  "common_name": "Nandina",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Nandina domestica BotGardBln1105Leaves.JPG",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000192",
+  "scientific_name": "Labeo ariza",
+  "common_name": "Ariza",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "960px-Labeo_ariza_Mintern_132.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000193",
+  "scientific_name": "Labeo boga",
+  "common_name": "Boga",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Labeo boga Griesbach 128.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000196",
+  "scientific_name": "Bagarius yarrelli",
+  "common_name": "Goonch (Yarrell's)",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Bagarius yarrellii Mintern 115.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000197",
+  "scientific_name": "Glyptothorax telchitta",
+  "common_name": "Telchitta catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Glyptosternum telchitta Griesbach 116.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000198",
+  "scientific_name": "Glyptothorax cavia",
+  "common_name": "Stone catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Euglyptosternum lineatum Griesbach 116.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000199",
+  "scientific_name": "Glyptothorax madraspatanus",
+  "common_name": "Madras catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Glyptosternum madraspatanum Griesbach 116.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000200",
+  "scientific_name": "Glyptothorax trilineatus",
+  "common_name": "Three-lined catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Glyptosternum trilineatum Griesbach 116.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000201",
+  "scientific_name": "Glyptothorax pectinopterus",
+  "common_name": "Pectinopterus catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Glyptothorax pectinopterus.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000203",
+  "scientific_name": "Gagata cenia",
+  "common_name": "South Asian gagata",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Gagata cenia Mintern 115.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000204",
+  "scientific_name": "Gagata viridescens",
+  "common_name": "Green gagata",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Sosnowiec, Ulica Ma\u0142achowskiego, 10.11.2024, KsP 060.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000207",
+  "scientific_name": "Sisor rabdophorus",
+  "common_name": "Sisor catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Sisor rabdophorus Hardwicke.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000212",
+  "scientific_name": "Pseudecheneis sulcatus",
+  "common_name": "Sucker catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Pseudecheneis sulcatus Griesbach 116.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000221",
+  "scientific_name": "Schizothorax labiatus",
+  "common_name": "Thick-lipped snow trout",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Schizothorax chrysochlorus Achilles 123.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000224",
+  "scientific_name": "Tor tor",
+  "common_name": "Tor mahseer",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Brandenburger Tor nachts.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000226",
+  "scientific_name": "Tor mussullah",
+  "common_name": "Humpback mahseer",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus musullah Sykes.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000227",
+  "scientific_name": "Naziritor chelynoides",
+  "common_name": "Dark mahseer",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus chilinoides Mintern 139.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000230",
+  "scientific_name": "Neolissochilus hexastichus",
+  "common_name": "Six-striped mahseer",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus hexastichus Achilles 136.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000231",
+  "scientific_name": "Raiamas bola",
+  "common_name": "Bola barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Raiamas bola Thomas.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000232",
+  "scientific_name": "Raiamas guttatus",
+  "common_name": "Spotted danio",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barilius guttatus Achilles 149.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000235",
+  "scientific_name": "Crossocheilus latius",
+  "common_name": "Lati barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Cirrhina latia Achilles 130.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000241",
+  "scientific_name": "Parachanna africana",
+  "common_name": "African snakehead",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Parachanna africana.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000274",
+  "scientific_name": "Mastacembelus pancalus",
+  "common_name": "Barred spiny eel",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Mastacembelus pancalus Ford 72.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000301",
+  "scientific_name": "Puntius amphibius",
+  "common_name": "Amphibious barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus amphibius Mintern 142.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000302",
+  "scientific_name": "Puntius dorsalis",
+  "common_name": "Dorsal barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus dorsalis Mintern 142.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000304",
+  "scientific_name": "Puntius jerdoni",
+  "common_name": "Jerdon's barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus jerdoni Mintern 138.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000305",
+  "scientific_name": "Puntius melanampyx",
+  "common_name": "Black-spotted barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Barbus_melanampyx_Mintern_139.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000314",
+  "scientific_name": "Systomus pleurotaenia",
+  "common_name": "One-striped barb",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Breeder and sportsman (1899) (20415272331).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000316",
+  "scientific_name": "Pachypterus atherinoides",
+  "common_name": "Freshwater anchovy",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "D. Marcus Elieser Bloch's, aus\u00fcbenden Arztes zu Berlin ... Oeconomische Naturgeschichte der Fische Deutschlands (20308359913).jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000318",
+  "scientific_name": "Coilia ramcarati",
+  "common_name": "Tapertail anchovy",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Coilia ramcarati Achilles 159.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000321",
+  "scientific_name": "Gudusia chapra",
+  "common_name": "Indian river shad",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Clupea chapra Achilles 161.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000340",
+  "scientific_name": "Rasbora daniconius",
+  "common_name": "Striped rasbora",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "RasboraDanicorniusBeavan.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000341",
+  "scientific_name": "Rasbora rasbora",
+  "common_name": "Scissortail rasbora",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Cyprinus marginatus (Rasbora rasbora) - Haludar.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000344",
+  "scientific_name": "Rasbora neilgherriensis",
+  "common_name": "Nilgiri rasbora",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Rasbora neilgherriensis Achilles 146.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000345",
+  "scientific_name": "Rasbora elanga",
+  "common_name": "Elanga",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Rasbora elanga Achilles 146.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000348",
+  "scientific_name": "Chela laubuca",
+  "common_name": "Hatchetfish Chela",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Perilampus laubuca Mintern 151.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000349",
+  "scientific_name": "Salmophasia bacaila",
+  "common_name": "Razorbelly minnow",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Saphu u2.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000351",
+  "scientific_name": "Parluciosoma daniconius",
+  "common_name": "Striped rasbora",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Stamp of Indonesia - 1983 - Colnect 256019 - Brilliant Rasbora Rasbora einthoveni.jpeg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000352",
+  "scientific_name": "Acanthophthalmus anguillaris",
+  "common_name": "Loach",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Ken Loach.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000362",
+  "scientific_name": "Mystus cavasius",
+  "common_name": "Gangetic mystus Tengra",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Macrones cavasius Mintern 100.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000364",
+  "scientific_name": "Mystus bleekeri",
+  "common_name": "Bleeker's catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Pseudoplatystoma Species.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000367",
+  "scientific_name": "Mystus armatus",
+  "common_name": "Armed catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Macrones armatus Mintern 101.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000369",
+  "scientific_name": "Mystus keletius",
+  "common_name": "Keletius catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Macrones keletius Mintern 98.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000374",
+  "scientific_name": "Rita rita",
+  "common_name": "Rita catfish Rita",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Rita - Queen of Speed (Alton Towers) 03.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000375",
+  "scientific_name": "Rita gogra",
+  "common_name": "Gogra catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Phractocephalus gogra Sykes.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000376",
+  "scientific_name": "Rita pavimentata",
+  "common_name": "Pavement catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Rita pavimentata Mintern 103.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000377",
+  "scientific_name": "Rita chrysea",
+  "common_name": "Golden rita",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Rita chrysea Mintern104.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000378",
+  "scientific_name": "Clupisoma garua",
+  "common_name": "Garua bacha Garua",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Clupisoma garua Thomas.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000382",
+  "scientific_name": "Eutropiichthys murius",
+  "common_name": "Murius vacha",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Pseudotropius murius Mintern 108.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000384",
+  "scientific_name": "Pseudeutropius atherinoides",
+  "common_name": "Puffer catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Neotropius atherinoides.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000386",
+  "scientific_name": "Neotropius atherinoides",
+  "common_name": "Indian shovelmouth catfish",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Neotropius atherinoides.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000389",
+  "scientific_name": "Pterocryptis cochinchinensis",
+  "common_name": "Wynaad silurid",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Silurus cochinsinensis Mintern 113.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000392",
+  "scientific_name": "Sarotherodon galilaeus",
+  "common_name": "Galilaeus tilapia",
+  "reason": "not a real photo (illustration/engraving/stamp/wrong subject) \u2014 visual sweep 30 Nov",
+  "old_file": "Sagalgm0.png",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000359",
+  "scientific_name": "Clarias dayi",
+  "common_name": "Day's catfish",
+  "reason": "duplicate shared photo (same file as FISH-FW-000358)",
+  "old_file": "Eatta or koori.jpg",
+  "old_source": "Wikimedia Commons"
+ },
+ {
+  "species_id": "FISH-FW-000083",
+  "scientific_name": "Batasio batasio",
+  "common_name": "Batasio catfish",
+  "reason": "recovery candidate was Batasio fasciolatus, not Batasio batasio (wrong species)",
+  "old_file": "Batasio fasciolatus.jpg"
+ },
+ {
+  "species_id": "FISH-FW-000095",
+  "scientific_name": "Trichogaster fasciatus",
+  "common_name": "Banded gourami",
+  "reason": "recovery candidate was a giant gourami (Osphronemus), not Trichogaster fasciatus (wrong species)",
+  "old_file": "Giant gourami from above.jpg"
+ },
+ {
+  "species_id": "FISH-FW-000205",
+  "scientific_name": "Gagata gagata",
+  "common_name": "Gagata catfish",
+  "reason": "recovery candidate was Gagata itchkeea, not Gagata gagata (wrong species)",
+  "old_file": "Nangra ichthya.jpg"
+ }
+]

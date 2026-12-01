@@ -1,0 +1,2007 @@
+[
+ {
+  "species_id": "FISH-FW-000001",
+  "scientific_name": "Aborichthys elongatus",
+  "common_name": "Elongated goby Sputum"
+ },
+ {
+  "species_id": "FISH-FW-000002",
+  "scientific_name": "Aborichthys garoensis",
+  "common_name": "Garo garra"
+ },
+ {
+  "species_id": "FISH-FW-000003",
+  "scientific_name": "Aborichthys kempi",
+  "common_name": "Kemp's loach"
+ },
+ {
+  "species_id": "FISH-FW-000004",
+  "scientific_name": "Acanthocobitis botia",
+  "common_name": "Mottled loach Gadera"
+ },
+ {
+  "species_id": "FISH-FW-000005",
+  "scientific_name": "Acanthocobitis rubidipinnis",
+  "common_name": "Red-finned loach Gadera"
+ },
+ {
+  "species_id": "FISH-FW-000006",
+  "scientific_name": "Acanthocobitis zonalternans",
+  "common_name": "Himalayan loach"
+ },
+ {
+  "species_id": "FISH-FW-000007",
+  "scientific_name": "Acentrogobius bontii",
+  "common_name": "Barreye goby"
+ },
+ {
+  "species_id": "FISH-FW-000008",
+  "scientific_name": "Acentrogobius griseus",
+  "common_name": "Grey goby"
+ },
+ {
+  "species_id": "FISH-FW-000009",
+  "scientific_name": "Acrocheilus alburnus",
+  "common_name": "Chiselmouth"
+ },
+ {
+  "species_id": "FISH-FW-000010",
+  "scientific_name": "Ailia coila",
+  "common_name": "Gangetic ailia Kajuli"
+ },
+ {
+  "species_id": "FISH-FW-000011",
+  "scientific_name": "Ailiichthys punctata",
+  "common_name": "Ailiichthys Aili"
+ },
+ {
+  "species_id": "FISH-FW-000012",
+  "scientific_name": "Alburnoides bipunctatus",
+  "common_name": "Lough chub"
+ },
+ {
+  "species_id": "FISH-FW-000013",
+  "scientific_name": "Alestes schoutedeni",
+  "common_name": "Schoutedeni's carp"
+ },
+ {
+  "species_id": "FISH-FW-000014",
+  "scientific_name": "Amblypharyngodon mola",
+  "common_name": "Mola carplets Molar"
+ },
+ {
+  "species_id": "FISH-FW-000015",
+  "scientific_name": "Amblyceps arunachalensis",
+  "common_name": "Arunachal torrent catfish"
+ },
+ {
+  "species_id": "FISH-FW-000016",
+  "scientific_name": "Amblyceps mangois",
+  "common_name": "Indian torrent catfish"
+ },
+ {
+  "species_id": "FISH-FW-000017",
+  "scientific_name": "Amblyceps tenuispinis",
+  "common_name": "Indian torrent catfish"
+ },
+ {
+  "species_id": "FISH-FW-000018",
+  "scientific_name": "Anabas testudineus",
+  "common_name": "Climbing perch Koi"
+ },
+ {
+  "species_id": "FISH-FW-000019",
+  "scientific_name": "Anguilla bengalensis bengalensis",
+  "common_name": "Indian mottled eel"
+ },
+ {
+  "species_id": "FISH-FW-000020",
+  "scientific_name": "Aplocheilus blockii",
+  "common_name": "Green panchax"
+ },
+ {
+  "species_id": "FISH-FW-000021",
+  "scientific_name": "Aplocheilus panchax",
+  "common_name": "Blue panchax Killi"
+ },
+ {
+  "species_id": "FISH-FW-000022",
+  "scientific_name": "Aplocheilus parvus",
+  "common_name": "Dwarf panchax"
+ },
+ {
+  "species_id": "FISH-FW-000023",
+  "scientific_name": "Aplocheilus lineatus",
+  "common_name": "Striped panchax"
+ },
+ {
+  "species_id": "FISH-FW-000024",
+  "scientific_name": "Aspidoparia morar",
+  "common_name": "Aspidoparia Morari"
+ },
+ {
+  "species_id": "FISH-FW-000025",
+  "scientific_name": "Aspidoparia jaya",
+  "common_name": "Jaya"
+ },
+ {
+  "species_id": "FISH-FW-000026",
+  "scientific_name": "Aspidoparia microlepis",
+  "common_name": "Small-scaled barb"
+ },
+ {
+  "species_id": "FISH-FW-000027",
+  "scientific_name": "Ambassis ambassis",
+  "common_name": "Scarab fish"
+ },
+ {
+  "species_id": "FISH-FW-000028",
+  "scientific_name": "Ambassis nama",
+  "common_name": "Nama glassy"
+ },
+ {
+  "species_id": "FISH-FW-000029",
+  "scientific_name": "Ambassis dussumieri",
+  "common_name": "Indian glassy"
+ },
+ {
+  "species_id": "FISH-FW-000030",
+  "scientific_name": "Apogon nigripinnis",
+  "common_name": "Blackfin cardinalfish"
+ },
+ {
+  "species_id": "FISH-FW-000031",
+  "scientific_name": "Apogon trimaculatus",
+  "common_name": "Three-spot cardinalfish"
+ },
+ {
+  "species_id": "FISH-FW-000032",
+  "scientific_name": "Ambassis miops",
+  "common_name": "Bigeye glassy"
+ },
+ {
+  "species_id": "FISH-FW-000033",
+  "scientific_name": "Aristichthys nobilis",
+  "common_name": "Bighead carp"
+ },
+ {
+  "species_id": "FISH-FW-000034",
+  "scientific_name": "Aphyocypris chinensis",
+  "common_name": "Chinese bitterling"
+ },
+ {
+  "species_id": "FISH-FW-000035",
+  "scientific_name": "Aplocheilus dayi",
+  "common_name": "Day's killifish"
+ },
+ {
+  "species_id": "FISH-FW-000036",
+  "scientific_name": "Aplocheilus kirchii",
+  "common_name": "Kirch's killifish"
+ },
+ {
+  "species_id": "FISH-FW-000037",
+  "scientific_name": "Arius arius",
+  "common_name": "Threadfin sea catfish"
+ },
+ {
+  "species_id": "FISH-FW-000038",
+  "scientific_name": "Arius coila",
+  "common_name": "Coila sea catfish"
+ },
+ {
+  "species_id": "FISH-FW-000039",
+  "scientific_name": "Arius sona",
+  "common_name": "Sona sea catfish"
+ },
+ {
+  "species_id": "FISH-FW-000040",
+  "scientific_name": "Amblypharyngodon atkinsonii",
+  "common_name": "Atkinson's carplet"
+ },
+ {
+  "species_id": "FISH-FW-000041",
+  "scientific_name": "Amblypharyngodon microlepis",
+  "common_name": "Barred carplet"
+ },
+ {
+  "species_id": "FISH-FW-000042",
+  "scientific_name": "Amblypharyngodon melettinensis",
+  "common_name": "Banded carplet"
+ },
+ {
+  "species_id": "FISH-FW-000043",
+  "scientific_name": "Amblypharyngodon orbicularis",
+  "common_name": "Orbircular carplet"
+ },
+ {
+  "species_id": "FISH-FW-000044",
+  "scientific_name": "Acanthocobitis pavonacea",
+  "common_name": "Peacock loach"
+ },
+ {
+  "species_id": "FISH-FW-000045",
+  "scientific_name": "Acantopsis choirorhynchos",
+  "common_name": "Horseface loach"
+ },
+ {
+  "species_id": "FISH-FW-000046",
+  "scientific_name": "Barilius barila",
+  "common_name": "Barila River barb"
+ },
+ {
+  "species_id": "FISH-FW-000047",
+  "scientific_name": "Barilius bendelisis",
+  "common_name": "Hamilton's barila"
+ },
+ {
+  "species_id": "FISH-FW-000048",
+  "scientific_name": "Barilius barna",
+  "common_name": "Barna"
+ },
+ {
+  "species_id": "FISH-FW-000049",
+  "scientific_name": "Barilius bakeri",
+  "common_name": "Baker's baril"
+ },
+ {
+  "species_id": "FISH-FW-000050",
+  "scientific_name": "Barilius bendeleli",
+  "common_name": "Bigmouth baril"
+ },
+ {
+  "species_id": "FISH-FW-000051",
+  "scientific_name": "Barilius shacra",
+  "common_name": "Shacra"
+ },
+ {
+  "species_id": "FISH-FW-000052",
+  "scientific_name": "Barilius vagra",
+  "common_name": "Vagra"
+ },
+ {
+  "species_id": "FISH-FW-000053",
+  "scientific_name": "Barilius tileo",
+  "common_name": "Tileo"
+ },
+ {
+  "species_id": "FISH-FW-000054",
+  "scientific_name": "Barilius radiatus",
+  "common_name": "Radiated baril"
+ },
+ {
+  "species_id": "FISH-FW-000055",
+  "scientific_name": "Barilius bola",
+  "common_name": "Bola barb"
+ },
+ {
+  "species_id": "FISH-FW-000056",
+  "scientific_name": "Barilius jalkapoor",
+  "common_name": "Jalkapoor"
+ },
+ {
+  "species_id": "FISH-FW-000057",
+  "scientific_name": "Barilius lahorensis",
+  "common_name": "Lahori barb"
+ },
+ {
+  "species_id": "FISH-FW-000058",
+  "scientific_name": "Barilius modestus",
+  "common_name": "Modest barb"
+ },
+ {
+  "species_id": "FISH-FW-000059",
+  "scientific_name": "Barilius ponticulus",
+  "common_name": "Bridge barb"
+ },
+ {
+  "species_id": "FISH-FW-000060",
+  "scientific_name": "Barilius raja",
+  "common_name": "Raja baril"
+ },
+ {
+  "species_id": "FISH-FW-000061",
+  "scientific_name": "Barilius gatensis",
+  "common_name": "Ghats baril"
+ },
+ {
+  "species_id": "FISH-FW-000062",
+  "scientific_name": "Barilius dimorphicus",
+  "common_name": "Dimorphic baril"
+ },
+ {
+  "species_id": "FISH-FW-000063",
+  "scientific_name": "Barilius dogarsinghi",
+  "common_name": "Dogarsinghi baril"
+ },
+ {
+  "species_id": "FISH-FW-000064",
+  "scientific_name": "Barilius fasciolatus",
+  "common_name": "Banded baril"
+ },
+ {
+  "species_id": "FISH-FW-000065",
+  "scientific_name": "Barbodes carnaticus",
+  "common_name": "Carnatic barb"
+ },
+ {
+  "species_id": "FISH-FW-000066",
+  "scientific_name": "Barbodes ticto",
+  "common_name": "Ticto barb"
+ },
+ {
+  "species_id": "FISH-FW-000067",
+  "scientific_name": "Barbodes sophore",
+  "common_name": "Pool barb Puthi"
+ },
+ {
+  "species_id": "FISH-FW-000068",
+  "scientific_name": "Barbodes sarana",
+  "common_name": "Olive barb Sarana"
+ },
+ {
+  "species_id": "FISH-FW-000069",
+  "scientific_name": "Barbodes chrysochlora",
+  "common_name": "Golden barb"
+ },
+ {
+  "species_id": "FISH-FW-000070",
+  "scientific_name": "Barbodes hexagonolepis",
+  "common_name": "Six-banded highland trout"
+ },
+ {
+  "species_id": "FISH-FW-000071",
+  "scientific_name": "Barbodes terpressuroides",
+  "common_name": "Terpressuroid barb"
+ },
+ {
+  "species_id": "FISH-FW-000072",
+  "scientific_name": "Barbodes assimilis",
+  "common_name": "Assamese barb"
+ },
+ {
+  "species_id": "FISH-FW-000073",
+  "scientific_name": "Barbus amphibius",
+  "common_name": "Amphibious barb"
+ },
+ {
+  "species_id": "FISH-FW-000074",
+  "scientific_name": "Barbus bata",
+  "common_name": "Bata"
+ },
+ {
+  "species_id": "FISH-FW-000075",
+  "scientific_name": "Barbus chola",
+  "common_name": "Chola barb"
+ },
+ {
+  "species_id": "FISH-FW-000076",
+  "scientific_name": "Barbus conchonius",
+  "common_name": "Rosy barb"
+ },
+ {
+  "species_id": "FISH-FW-000077",
+  "scientific_name": "Barbus gelius",
+  "common_name": "Gelius barb"
+ },
+ {
+  "species_id": "FISH-FW-000078",
+  "scientific_name": "Barbus ticto",
+  "common_name": "Ticto barb"
+ },
+ {
+  "species_id": "FISH-FW-000079",
+  "scientific_name": "Barbus sophore",
+  "common_name": "Pool barb"
+ },
+ {
+  "species_id": "FISH-FW-000080",
+  "scientific_name": "Barbus sarana",
+  "common_name": "Olive barb"
+ },
+ {
+  "species_id": "FISH-FW-000081",
+  "scientific_name": "Barbonymus gonionotus",
+  "common_name": "Java barb"
+ },
+ {
+  "species_id": "FISH-FW-000082",
+  "scientific_name": "Barbonymus schwanenfeldii",
+  "common_name": "Tinfoil barb"
+ },
+ {
+  "species_id": "FISH-FW-000083",
+  "scientific_name": "Batasio batasio",
+  "common_name": "Batasio catfish"
+ },
+ {
+  "species_id": "FISH-FW-000084",
+  "scientific_name": "Batasio fasciolatus",
+  "common_name": "Batasio fasciatus"
+ },
+ {
+  "species_id": "FISH-FW-000085",
+  "scientific_name": "Batasio tengana",
+  "common_name": "Tengana catfish Tengana"
+ },
+ {
+  "species_id": "FISH-FW-000086",
+  "scientific_name": "Belontia signata",
+  "common_name": "Ceylonese combtail"
+ },
+ {
+  "species_id": "FISH-FW-000087",
+  "scientific_name": "Betta splendens",
+  "common_name": "Siamese fighting fish"
+ },
+ {
+  "species_id": "FISH-FW-000088",
+  "scientific_name": "Betta rutilans",
+  "common_name": "Red dwarf fighter"
+ },
+ {
+  "species_id": "FISH-FW-000089",
+  "scientific_name": "Betta pugnax",
+  "common_name": "Penang betta"
+ },
+ {
+  "species_id": "FISH-FW-000090",
+  "scientific_name": "Colisa fasciata",
+  "common_name": "Banded gourami"
+ },
+ {
+  "species_id": "FISH-FW-000091",
+  "scientific_name": "Colisa lalia",
+  "common_name": "Dwarf gourami"
+ },
+ {
+  "species_id": "FISH-FW-000092",
+  "scientific_name": "Colisa chuna",
+  "common_name": "Honey gourami"
+ },
+ {
+  "species_id": "FISH-FW-000093",
+  "scientific_name": "Colisa labiosa",
+  "common_name": "Thick-lipped gourami"
+ },
+ {
+  "species_id": "FISH-FW-000094",
+  "scientific_name": "Macropodus opercularis",
+  "common_name": "Paradise fish"
+ },
+ {
+  "species_id": "FISH-FW-000095",
+  "scientific_name": "Trichogaster fasciatus",
+  "common_name": "Banded gourami"
+ },
+ {
+  "species_id": "FISH-FW-000096",
+  "scientific_name": "Trichogaster lalius",
+  "common_name": "Dwarf gourami"
+ },
+ {
+  "species_id": "FISH-FW-000097",
+  "scientific_name": "Trichogaster chuna",
+  "common_name": "Honey gourami"
+ },
+ {
+  "species_id": "FISH-FW-000098",
+  "scientific_name": "Trichogaster labiosa",
+  "common_name": "Thick-lipped gourami"
+ },
+ {
+  "species_id": "FISH-FW-000099",
+  "scientific_name": "Brachydanio rerio",
+  "common_name": "Zebra danio"
+ },
+ {
+  "species_id": "FISH-FW-000100",
+  "scientific_name": "Brachydanio albolineata",
+  "common_name": "Pearl danio"
+ },
+ {
+  "species_id": "FISH-FW-000101",
+  "scientific_name": "Brachydanio frankei",
+  "common_name": "Leopard danio"
+ },
+ {
+  "species_id": "FISH-FW-000102",
+  "scientific_name": "Brachydanio nigrofasciata",
+  "common_name": "Striped danio"
+ },
+ {
+  "species_id": "FISH-FW-000103",
+  "scientific_name": "Brachydanio roseopunctata",
+  "common_name": "Rose danio"
+ },
+ {
+  "species_id": "FISH-FW-000104",
+  "scientific_name": "Chagunius chagunio",
+  "common_name": "Chagunius chagunio"
+ },
+ {
+  "species_id": "FISH-FW-000105",
+  "scientific_name": "Carassius auratus",
+  "common_name": "Goldfish"
+ },
+ {
+  "species_id": "FISH-FW-000106",
+  "scientific_name": "Carassius carassius",
+  "common_name": "Crucian carp"
+ },
+ {
+  "species_id": "FISH-FW-000107",
+  "scientific_name": "Catla catla",
+  "common_name": "Catla Bhakur"
+ },
+ {
+  "species_id": "FISH-FW-000108",
+  "scientific_name": "Cirrhinus cirrhosus",
+  "common_name": "Mrigal Mrigel"
+ },
+ {
+  "species_id": "FISH-FW-000109",
+  "scientific_name": "Cirrhinus reba",
+  "common_name": "Reba carp Reba"
+ },
+ {
+  "species_id": "FISH-FW-000110",
+  "scientific_name": "Ctenopharyngodon idella",
+  "common_name": "Grass carp"
+ },
+ {
+  "species_id": "FISH-FW-000111",
+  "scientific_name": "Cyprinus carpio",
+  "common_name": "Common carp"
+ },
+ {
+  "species_id": "FISH-FW-000112",
+  "scientific_name": "Cyprinus carpio var. specularis",
+  "common_name": "Mirror carp"
+ },
+ {
+  "species_id": "FISH-FW-000113",
+  "scientific_name": "Cyprinus carpio var. nudus",
+  "common_name": "Leather carp"
+ },
+ {
+  "species_id": "FISH-FW-000114",
+  "scientific_name": "Danio devario",
+  "common_name": "Devario Devario"
+ },
+ {
+  "species_id": "FISH-FW-000115",
+  "scientific_name": "Danio dangila",
+  "common_name": "Bengal danio Dangila"
+ },
+ {
+  "species_id": "FISH-FW-000116",
+  "scientific_name": "Danio rerio",
+  "common_name": "Zebra danio"
+ },
+ {
+  "species_id": "FISH-FW-000117",
+  "scientific_name": "Devario aequipinnatus",
+  "common_name": "Giant danio"
+ },
+ {
+  "species_id": "FISH-FW-000118",
+  "scientific_name": "Devario anomalus",
+  "common_name": "Devario anomalus"
+ },
+ {
+  "species_id": "FISH-FW-000119",
+  "scientific_name": "Devario apogon",
+  "common_name": "Apogon danio"
+ },
+ {
+  "species_id": "FISH-FW-000120",
+  "scientific_name": "Devario assamensis",
+  "common_name": "Assam danio"
+ },
+ {
+  "species_id": "FISH-FW-000121",
+  "scientific_name": "Devario devario",
+  "common_name": "Devario"
+ },
+ {
+  "species_id": "FISH-FW-000122",
+  "scientific_name": "Devario fraseri",
+  "common_name": "Fraser's danio"
+ },
+ {
+  "species_id": "FISH-FW-000123",
+  "scientific_name": "Devario malabaricus",
+  "common_name": "Malabar danio"
+ },
+ {
+  "species_id": "FISH-FW-000124",
+  "scientific_name": "Devario maetaengensis",
+  "common_name": "Maetaeng danio"
+ },
+ {
+  "species_id": "FISH-FW-000125",
+  "scientific_name": "Devario manipurensis",
+  "common_name": "Manipur danio"
+ },
+ {
+  "species_id": "FISH-FW-000126",
+  "scientific_name": "Devario naganensis",
+  "common_name": "Naga danio"
+ },
+ {
+  "species_id": "FISH-FW-000127",
+  "scientific_name": "Devario pathirana",
+  "common_name": "Pathirana's danio"
+ },
+ {
+  "species_id": "FISH-FW-000128",
+  "scientific_name": "Devario regina",
+  "common_name": "Queen danio"
+ },
+ {
+  "species_id": "FISH-FW-000129",
+  "scientific_name": "Devario shanensis",
+  "common_name": "Shan danio"
+ },
+ {
+  "species_id": "FISH-FW-000130",
+  "scientific_name": "Devario strigillifer",
+  "common_name": "Strigillifer danio"
+ },
+ {
+  "species_id": "FISH-FW-000131",
+  "scientific_name": "Devario worriori",
+  "common_name": "Worriori danio"
+ },
+ {
+  "species_id": "FISH-FW-000132",
+  "scientific_name": "Batasio fasciatus",
+  "common_name": "Batasio fasciatus"
+ },
+ {
+  "species_id": "FISH-FW-000133",
+  "scientific_name": "Batasio pakistanicus",
+  "common_name": "Pakistan batasio"
+ },
+ {
+  "species_id": "FISH-FW-000134",
+  "scientific_name": "Batasio dayi",
+  "common_name": "Day's batasio"
+ },
+ {
+  "species_id": "FISH-FW-000135",
+  "scientific_name": "Batasio havmolleri",
+  "common_name": "Havmoller's batasio"
+ },
+ {
+  "species_id": "FISH-FW-000136",
+  "scientific_name": "Channa gachua",
+  "common_name": "Dwarf snakehead Gachua"
+ },
+ {
+  "species_id": "FISH-FW-000137",
+  "scientific_name": "Channa marulius",
+  "common_name": "Great snakehead Sol"
+ },
+ {
+  "species_id": "FISH-FW-000138",
+  "scientific_name": "Channa punctata",
+  "common_name": "Spotted snakehead Ching"
+ },
+ {
+  "species_id": "FISH-FW-000139",
+  "scientific_name": "Channa striata",
+  "common_name": "Striped snakehead Murrel"
+ },
+ {
+  "species_id": "FISH-FW-000140",
+  "scientific_name": "Channa stewartii",
+  "common_name": "Barred snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000141",
+  "scientific_name": "Channa bleheri",
+  "common_name": "Rainbow snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000142",
+  "scientific_name": "Channa orientalis",
+  "common_name": "Green snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000143",
+  "scientific_name": "Cobitis bilineata",
+  "common_name": "Two-striped loach"
+ },
+ {
+  "species_id": "FISH-FW-000144",
+  "scientific_name": "Cobitis choii",
+  "common_name": "Choi's loach"
+ },
+ {
+  "species_id": "FISH-FW-000145",
+  "scientific_name": "Cobitis botia",
+  "common_name": "Mottled loach"
+ },
+ {
+  "species_id": "FISH-FW-000146",
+  "scientific_name": "Cobitis taenia",
+  "common_name": "Spiny loach"
+ },
+ {
+  "species_id": "FISH-FW-000147",
+  "scientific_name": "Lepidocephalichthys guntea",
+  "common_name": "Guntea loach Gutam"
+ },
+ {
+  "species_id": "FISH-FW-000148",
+  "scientific_name": "Lepidocephalichthys thermalis",
+  "common_name": "Indian loach"
+ },
+ {
+  "species_id": "FISH-FW-000149",
+  "scientific_name": "Lepidocephalichthys irrorata",
+  "common_name": "Irrawaddy loach"
+ },
+ {
+  "species_id": "FISH-FW-000150",
+  "scientific_name": "Pangio pangia",
+  "common_name": "Coolie loach"
+ },
+ {
+  "species_id": "FISH-FW-000151",
+  "scientific_name": "Pangio kuhlii",
+  "common_name": "Kuhli loach"
+ },
+ {
+  "species_id": "FISH-FW-000152",
+  "scientific_name": "Oreochromis mossambicus",
+  "common_name": "Mozambique tilapia"
+ },
+ {
+  "species_id": "FISH-FW-000153",
+  "scientific_name": "Oreochromis niloticus",
+  "common_name": "Nile tilapia"
+ },
+ {
+  "species_id": "FISH-FW-000154",
+  "scientific_name": "Oreochromis aureus",
+  "common_name": "Blue tilapia"
+ },
+ {
+  "species_id": "FISH-FW-000155",
+  "scientific_name": "Coptodon zillii",
+  "common_name": "Redbelly tilapia"
+ },
+ {
+  "species_id": "FISH-FW-000156",
+  "scientific_name": "Etroplus suratensis",
+  "common_name": "Green chromide Karimeen"
+ },
+ {
+  "species_id": "FISH-FW-000157",
+  "scientific_name": "Etroplus maculatus",
+  "common_name": "Orange chromide"
+ },
+ {
+  "species_id": "FISH-FW-000158",
+  "scientific_name": "Etroplus canarensis",
+  "common_name": "Canara pearlspot"
+ },
+ {
+  "species_id": "FISH-FW-000159",
+  "scientific_name": "Pterygoplichthys pardalis",
+  "common_name": "Sailfin catfish"
+ },
+ {
+  "species_id": "FISH-FW-000160",
+  "scientific_name": "Garra mullya",
+  "common_name": "Mullya garra"
+ },
+ {
+  "species_id": "FISH-FW-000161",
+  "scientific_name": "Garra lamta",
+  "common_name": "Lamta garra"
+ },
+ {
+  "species_id": "FISH-FW-000162",
+  "scientific_name": "Garra gotyla",
+  "common_name": "Goti garra"
+ },
+ {
+  "species_id": "FISH-FW-000163",
+  "scientific_name": "Garra annandalei",
+  "common_name": "Annandale's garra"
+ },
+ {
+  "species_id": "FISH-FW-000164",
+  "scientific_name": "Garra ceylonensis",
+  "common_name": "Ceylon garra"
+ },
+ {
+  "species_id": "FISH-FW-000165",
+  "scientific_name": "Garra gravelyi",
+  "common_name": "Gravely's garra"
+ },
+ {
+  "species_id": "FISH-FW-000166",
+  "scientific_name": "Garra naganensis",
+  "common_name": "Naga garra"
+ },
+ {
+  "species_id": "FISH-FW-000167",
+  "scientific_name": "Heteropneustes fossilis",
+  "common_name": "Stinging catfish Singhi"
+ },
+ {
+  "species_id": "FISH-FW-000168",
+  "scientific_name": "Clarias batrachus",
+  "common_name": "Walking catfish Magur"
+ },
+ {
+  "species_id": "FISH-FW-000169",
+  "scientific_name": "Clarias gariepinus",
+  "common_name": "African sharptooth catfish"
+ },
+ {
+  "species_id": "FISH-FW-000170",
+  "scientific_name": "Heteropneustes microps",
+  "common_name": "Small-eyed stinging catfish"
+ },
+ {
+  "species_id": "FISH-FW-000171",
+  "scientific_name": "Horabagrus brachysoma",
+  "common_name": "Sun catfish Mandli"
+ },
+ {
+  "species_id": "FISH-FW-000172",
+  "scientific_name": "Horabagrus nigricollaris",
+  "common_name": "Black-collared catfish"
+ },
+ {
+  "species_id": "FISH-FW-000173",
+  "scientific_name": "Ompok bimaculatus",
+  "common_name": "Butter catfish Pabda"
+ },
+ {
+  "species_id": "FISH-FW-000174",
+  "scientific_name": "Ompok pabda",
+  "common_name": "Pabdah catfish Pabda"
+ },
+ {
+  "species_id": "FISH-FW-000175",
+  "scientific_name": "Wallago attu",
+  "common_name": "Wallago catfish Freshwater"
+ },
+ {
+  "species_id": "FISH-FW-000176",
+  "scientific_name": "Ompok malabaricus",
+  "common_name": "Malabar butter catfish"
+ },
+ {
+  "species_id": "FISH-FW-000177",
+  "scientific_name": "Kryptopterus vitreolus",
+  "common_name": "Glass catfish"
+ },
+ {
+  "species_id": "FISH-FW-000178",
+  "scientific_name": "Kryptopterus bicirrhis",
+  "common_name": "Glass catfish"
+ },
+ {
+  "species_id": "FISH-FW-000179",
+  "scientific_name": "Labeo calbasu",
+  "common_name": "Kalbasu"
+ },
+ {
+  "species_id": "FISH-FW-000180",
+  "scientific_name": "Labeo bata",
+  "common_name": "Bata"
+ },
+ {
+  "species_id": "FISH-FW-000181",
+  "scientific_name": "Labeo rohita",
+  "common_name": "Rohu"
+ },
+ {
+  "species_id": "FISH-FW-000182",
+  "scientific_name": "Labeo fimbriatus",
+  "common_name": "Fringed-lipped carp"
+ },
+ {
+  "species_id": "FISH-FW-000183",
+  "scientific_name": "Labeo dyocheilus",
+  "common_name": "Dyocheilus"
+ },
+ {
+  "species_id": "FISH-FW-000184",
+  "scientific_name": "Labeo gonius",
+  "common_name": "Gonius"
+ },
+ {
+  "species_id": "FISH-FW-000185",
+  "scientific_name": "Labeo boggut",
+  "common_name": "Boggut"
+ },
+ {
+  "species_id": "FISH-FW-000186",
+  "scientific_name": "Labeo pangusia",
+  "common_name": "Pangusia"
+ },
+ {
+  "species_id": "FISH-FW-000187",
+  "scientific_name": "Labeo dero",
+  "common_name": "Dera"
+ },
+ {
+  "species_id": "FISH-FW-000188",
+  "scientific_name": "Labeo angra",
+  "common_name": "Angra"
+ },
+ {
+  "species_id": "FISH-FW-000189",
+  "scientific_name": "Labeo dussumieri",
+  "common_name": "Dussumier's carp"
+ },
+ {
+  "species_id": "FISH-FW-000190",
+  "scientific_name": "Labeo kontius",
+  "common_name": "Kontius"
+ },
+ {
+  "species_id": "FISH-FW-000191",
+  "scientific_name": "Labeo nandina",
+  "common_name": "Nandina"
+ },
+ {
+  "species_id": "FISH-FW-000192",
+  "scientific_name": "Labeo ariza",
+  "common_name": "Ariza"
+ },
+ {
+  "species_id": "FISH-FW-000193",
+  "scientific_name": "Labeo boga",
+  "common_name": "Boga"
+ },
+ {
+  "species_id": "FISH-FW-000194",
+  "scientific_name": "Labeo coubie",
+  "common_name": "African carp"
+ },
+ {
+  "species_id": "FISH-FW-000195",
+  "scientific_name": "Bagarius bagarius",
+  "common_name": "Goonch Bagarius"
+ },
+ {
+  "species_id": "FISH-FW-000196",
+  "scientific_name": "Bagarius yarrelli",
+  "common_name": "Goonch (Yarrell's)"
+ },
+ {
+  "species_id": "FISH-FW-000197",
+  "scientific_name": "Glyptothorax telchitta",
+  "common_name": "Telchitta catfish"
+ },
+ {
+  "species_id": "FISH-FW-000198",
+  "scientific_name": "Glyptothorax cavia",
+  "common_name": "Stone catfish"
+ },
+ {
+  "species_id": "FISH-FW-000199",
+  "scientific_name": "Glyptothorax madraspatanus",
+  "common_name": "Madras catfish"
+ },
+ {
+  "species_id": "FISH-FW-000200",
+  "scientific_name": "Glyptothorax trilineatus",
+  "common_name": "Three-lined catfish"
+ },
+ {
+  "species_id": "FISH-FW-000201",
+  "scientific_name": "Glyptothorax pectinopterus",
+  "common_name": "Pectinopterus catfish"
+ },
+ {
+  "species_id": "FISH-FW-000202",
+  "scientific_name": "Glyptothorax garra",
+  "common_name": "Garra catfish"
+ },
+ {
+  "species_id": "FISH-FW-000203",
+  "scientific_name": "Gagata cenia",
+  "common_name": "South Asian gagata"
+ },
+ {
+  "species_id": "FISH-FW-000204",
+  "scientific_name": "Gagata viridescens",
+  "common_name": "Green gagata"
+ },
+ {
+  "species_id": "FISH-FW-000205",
+  "scientific_name": "Gagata gagata",
+  "common_name": "Gagata catfish"
+ },
+ {
+  "species_id": "FISH-FW-000206",
+  "scientific_name": "Nangra nangra",
+  "common_name": "Indian stone catfish"
+ },
+ {
+  "species_id": "FISH-FW-000207",
+  "scientific_name": "Sisor rabdophorus",
+  "common_name": "Sisor catfish"
+ },
+ {
+  "species_id": "FISH-FW-000208",
+  "scientific_name": "Sisor barbatulus",
+  "common_name": "Bearded sisorid"
+ },
+ {
+  "species_id": "FISH-FW-000209",
+  "scientific_name": "Erethistes pusillus",
+  "common_name": "Pygmy catfish"
+ },
+ {
+  "species_id": "FISH-FW-000210",
+  "scientific_name": "Erethistes hara",
+  "common_name": "Hara catfish"
+ },
+ {
+  "species_id": "FISH-FW-000211",
+  "scientific_name": "Erethistes horai",
+  "common_name": "Horai catfish"
+ },
+ {
+  "species_id": "FISH-FW-000212",
+  "scientific_name": "Pseudecheneis sulcatus",
+  "common_name": "Sucker catfish"
+ },
+ {
+  "species_id": "FISH-FW-000213",
+  "scientific_name": "Pseudecheneis pavoninus",
+  "common_name": "Peacock sucker catfish"
+ },
+ {
+  "species_id": "FISH-FW-000214",
+  "scientific_name": "Psilorhynchus balitora",
+  "common_name": "Balitora minnow Balitora"
+ },
+ {
+  "species_id": "FISH-FW-000215",
+  "scientific_name": "Psilorhynchus sucatio",
+  "common_name": "Sucatio"
+ },
+ {
+  "species_id": "FISH-FW-000216",
+  "scientific_name": "Psilorhynchus homaloptera",
+  "common_name": "Homaloptera minnow"
+ },
+ {
+  "species_id": "FISH-FW-000217",
+  "scientific_name": "Psilorhynchus microphthalmus",
+  "common_name": "Small-eyed balitora"
+ },
+ {
+  "species_id": "FISH-FW-000218",
+  "scientific_name": "Psilorhynchus pseudecheneis",
+  "common_name": "Pseudecheneis balitora"
+ },
+ {
+  "species_id": "FISH-FW-000219",
+  "scientific_name": "Schizothorax richardsonii",
+  "common_name": "Snow trout Asla"
+ },
+ {
+  "species_id": "FISH-FW-000220",
+  "scientific_name": "Schizothorax plagiostomus",
+  "common_name": "Snow trout Asla"
+ },
+ {
+  "species_id": "FISH-FW-000221",
+  "scientific_name": "Schizothorax labiatus",
+  "common_name": "Thick-lipped snow trout"
+ },
+ {
+  "species_id": "FISH-FW-000222",
+  "scientific_name": "Schizothorax progastus",
+  "common_name": "Deccan snow trout"
+ },
+ {
+  "species_id": "FISH-FW-000223",
+  "scientific_name": "Tor putitora",
+  "common_name": "Golden mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000224",
+  "scientific_name": "Tor tor",
+  "common_name": "Tor mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000225",
+  "scientific_name": "Tor khudree",
+  "common_name": "Deccan mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000226",
+  "scientific_name": "Tor mussullah",
+  "common_name": "Humpback mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000227",
+  "scientific_name": "Naziritor chelynoides",
+  "common_name": "Dark mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000228",
+  "scientific_name": "Neolissochilus hexagonolepis",
+  "common_name": "Chocolate mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000229",
+  "scientific_name": "Neolissochilus stracheyi",
+  "common_name": "Strachey's mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000230",
+  "scientific_name": "Neolissochilus hexastichus",
+  "common_name": "Six-striped mahseer"
+ },
+ {
+  "species_id": "FISH-FW-000231",
+  "scientific_name": "Raiamas bola",
+  "common_name": "Bola barb"
+ },
+ {
+  "species_id": "FISH-FW-000232",
+  "scientific_name": "Raiamas guttatus",
+  "common_name": "Spotted danio"
+ },
+ {
+  "species_id": "FISH-FW-000233",
+  "scientific_name": "Raiamas caeruleostriatus",
+  "common_name": "Blue-striped barb"
+ },
+ {
+  "species_id": "FISH-FW-000234",
+  "scientific_name": "Raiamas micropthalma",
+  "common_name": "Small-eyed danio"
+ },
+ {
+  "species_id": "FISH-FW-000235",
+  "scientific_name": "Crossocheilus latius",
+  "common_name": "Lati barb"
+ },
+ {
+  "species_id": "FISH-FW-000236",
+  "scientific_name": "Crossocheilus reticulatus",
+  "common_name": "Reticulated flying fox"
+ },
+ {
+  "species_id": "FISH-FW-000237",
+  "scientific_name": "Crossocheilus oblongus",
+  "common_name": "Flying fox"
+ },
+ {
+  "species_id": "FISH-FW-000238",
+  "scientific_name": "Gymnostomus ariza",
+  "common_name": "Ariza"
+ },
+ {
+  "species_id": "FISH-FW-000239",
+  "scientific_name": "Gymnostomus assimilis",
+  "common_name": "Assimilis carp"
+ },
+ {
+  "species_id": "FISH-FW-000240",
+  "scientific_name": "Cirrhinus mrigala",
+  "common_name": "Mrigal carp"
+ },
+ {
+  "species_id": "FISH-FW-000241",
+  "scientific_name": "Parachanna africana",
+  "common_name": "African snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000242",
+  "scientific_name": "Nandus nandus",
+  "common_name": "Gangetic leaffish"
+ },
+ {
+  "species_id": "FISH-FW-000243",
+  "scientific_name": "Badis badis",
+  "common_name": "Blue perch Badis"
+ },
+ {
+  "species_id": "FISH-FW-000244",
+  "scientific_name": "Parambassis ranga",
+  "common_name": "Indian glassy fish"
+ },
+ {
+  "species_id": "FISH-FW-000245",
+  "scientific_name": "Parambassis lala",
+  "common_name": "Highfin glassy"
+ },
+ {
+  "species_id": "FISH-FW-000246",
+  "scientific_name": "Chanda nama",
+  "common_name": "Elongate glassy"
+ },
+ {
+  "species_id": "FISH-FW-000247",
+  "scientific_name": "Chanda ranga",
+  "common_name": "Indian glassy"
+ },
+ {
+  "species_id": "FISH-FW-000248",
+  "scientific_name": "Datnioides polota",
+  "common_name": "Banded tigerfish"
+ },
+ {
+  "species_id": "FISH-FW-000249",
+  "scientific_name": "Scatophagus argus",
+  "common_name": "Spotted scat"
+ },
+ {
+  "species_id": "FISH-FW-000250",
+  "scientific_name": "Selenotoca multifasciata",
+  "common_name": "Banded archerfish"
+ },
+ {
+  "species_id": "FISH-FW-000251",
+  "scientific_name": "Tetraodon fluviatilis",
+  "common_name": "Green pufferfish"
+ },
+ {
+  "species_id": "FISH-FW-000252",
+  "scientific_name": "Tetraodon cutcutia",
+  "common_name": "Ocellated pufferfish Potka"
+ },
+ {
+  "species_id": "FISH-FW-000253",
+  "scientific_name": "Chelonodon patoca",
+  "common_name": "Milk spotted puffer"
+ },
+ {
+  "species_id": "FISH-FW-000254",
+  "scientific_name": "Gambusia affinis",
+  "common_name": "Mosquitofish"
+ },
+ {
+  "species_id": "FISH-FW-000255",
+  "scientific_name": "Gambusia holbrooki",
+  "common_name": "Eastern mosquitofish"
+ },
+ {
+  "species_id": "FISH-FW-000256",
+  "scientific_name": "Poecilia reticulata",
+  "common_name": "Guppy"
+ },
+ {
+  "species_id": "FISH-FW-000257",
+  "scientific_name": "Poecilia sphenops",
+  "common_name": "Molly"
+ },
+ {
+  "species_id": "FISH-FW-000258",
+  "scientific_name": "Xiphophorus hellerii",
+  "common_name": "Swordtail"
+ },
+ {
+  "species_id": "FISH-FW-000259",
+  "scientific_name": "Xiphophorus maculatus",
+  "common_name": "Platy"
+ },
+ {
+  "species_id": "FISH-FW-000260",
+  "scientific_name": "Glossogobius giuris",
+  "common_name": "Tank goby Bele"
+ },
+ {
+  "species_id": "FISH-FW-000261",
+  "scientific_name": "Glossogobius aureus",
+  "common_name": "Golden tank goby"
+ },
+ {
+  "species_id": "FISH-FW-000262",
+  "scientific_name": "Acentrogobius viridipunctatus",
+  "common_name": "Greenspotted goby"
+ },
+ {
+  "species_id": "FISH-FW-000263",
+  "scientific_name": "Pseudapocryptes elongatus",
+  "common_name": "Elongate mudskipper"
+ },
+ {
+  "species_id": "FISH-FW-000264",
+  "scientific_name": "Periophthalmus barbarus",
+  "common_name": "Atlantic mudskipper"
+ },
+ {
+  "species_id": "FISH-FW-000265",
+  "scientific_name": "Periophthalmus sobrinus",
+  "common_name": "Mudskipper"
+ },
+ {
+  "species_id": "FISH-FW-000266",
+  "scientific_name": "Boleophthalmus boddarti",
+  "common_name": "Mudskipper"
+ },
+ {
+  "species_id": "FISH-FW-000267",
+  "scientific_name": "Scartelaos histophorus",
+  "common_name": "Mudskipper"
+ },
+ {
+  "species_id": "FISH-FW-000268",
+  "scientific_name": "Rhinogobius giurinus",
+  "common_name": "Amur goby"
+ },
+ {
+  "species_id": "FISH-FW-000269",
+  "scientific_name": "Rhinogobius similis",
+  "common_name": "Freshwater goby"
+ },
+ {
+  "species_id": "FISH-FW-000270",
+  "scientific_name": "Oxyeleotris marmorata",
+  "common_name": "Marble goby"
+ },
+ {
+  "species_id": "FISH-FW-000271",
+  "scientific_name": "Brachygobius nunus",
+  "common_name": "Bumblebee goby"
+ },
+ {
+  "species_id": "FISH-FW-000272",
+  "scientific_name": "Brachygobius xanthozona",
+  "common_name": "Banded goby"
+ },
+ {
+  "species_id": "FISH-FW-000273",
+  "scientific_name": "Mastacembelus armatus",
+  "common_name": "Zig-zag eel Bam"
+ },
+ {
+  "species_id": "FISH-FW-000274",
+  "scientific_name": "Mastacembelus pancalus",
+  "common_name": "Barred spiny eel"
+ },
+ {
+  "species_id": "FISH-FW-000275",
+  "scientific_name": "Macrognathus pancalus",
+  "common_name": "Banded spiny eel"
+ },
+ {
+  "species_id": "FISH-FW-000276",
+  "scientific_name": "Macrognathus aral",
+  "common_name": "One-stripe spiny eel"
+ },
+ {
+  "species_id": "FISH-FW-000277",
+  "scientific_name": "Macrognathus siamensis",
+  "common_name": "Siamese spiny eel"
+ },
+ {
+  "species_id": "FISH-FW-000278",
+  "scientific_name": "Chitala chitala",
+  "common_name": "Clown knifefish Chital"
+ },
+ {
+  "species_id": "FISH-FW-000279",
+  "scientific_name": "Notopterus notopterus",
+  "common_name": "Bronze featherback Phol"
+ },
+ {
+  "species_id": "FISH-FW-000280",
+  "scientific_name": "Chitala ornata",
+  "common_name": "Spotted featherback"
+ },
+ {
+  "species_id": "FISH-FW-000281",
+  "scientific_name": "Chitala blanci",
+  "common_name": "Royal knifefish"
+ },
+ {
+  "species_id": "FISH-FW-000282",
+  "scientific_name": "Scleropages formosus",
+  "common_name": "Asian arowana"
+ },
+ {
+  "species_id": "FISH-FW-000283",
+  "scientific_name": "Oreichthys cosuatis",
+  "common_name": "Cosuatis barb"
+ },
+ {
+  "species_id": "FISH-FW-000284",
+  "scientific_name": "Oreichthys crenuchoides",
+  "common_name": "Crenuchoides barb"
+ },
+ {
+  "species_id": "FISH-FW-000285",
+  "scientific_name": "Oreichthys parvus",
+  "common_name": "Small Oreichthys"
+ },
+ {
+  "species_id": "FISH-FW-000286",
+  "scientific_name": "Pethia conchonius",
+  "common_name": "Rosy barb"
+ },
+ {
+  "species_id": "FISH-FW-000287",
+  "scientific_name": "Pethia ticto",
+  "common_name": "Ticto barb"
+ },
+ {
+  "species_id": "FISH-FW-000288",
+  "scientific_name": "Pethia gelius",
+  "common_name": "Gelius barb"
+ },
+ {
+  "species_id": "FISH-FW-000289",
+  "scientific_name": "Pethia phutunio",
+  "common_name": "Spottedsail barb"
+ },
+ {
+  "species_id": "FISH-FW-000290",
+  "scientific_name": "Pethia stoliczkana",
+  "common_name": "Stoliczka's barb"
+ },
+ {
+  "species_id": "FISH-FW-000291",
+  "scientific_name": "Puntius sophore",
+  "common_name": "Pool barb"
+ },
+ {
+  "species_id": "FISH-FW-000292",
+  "scientific_name": "Puntius sarana",
+  "common_name": "Olive barb"
+ },
+ {
+  "species_id": "FISH-FW-000293",
+  "scientific_name": "Puntius chola",
+  "common_name": "Chola barb"
+ },
+ {
+  "species_id": "FISH-FW-000294",
+  "scientific_name": "Puntius conchonius",
+  "common_name": "Rosy barb"
+ },
+ {
+  "species_id": "FISH-FW-000295",
+  "scientific_name": "Puntius denisonii",
+  "common_name": "Denison barb"
+ },
+ {
+  "species_id": "FISH-FW-000296",
+  "scientific_name": "Puntius filamentosus",
+  "common_name": "Filament barb"
+ },
+ {
+  "species_id": "FISH-FW-000297",
+  "scientific_name": "Puntius mahecola",
+  "common_name": "Mahecola barb"
+ },
+ {
+  "species_id": "FISH-FW-000298",
+  "scientific_name": "Puntius ticto",
+  "common_name": "Ticto barb"
+ },
+ {
+  "species_id": "FISH-FW-000299",
+  "scientific_name": "Puntius vittatus",
+  "common_name": "Aruli barb"
+ },
+ {
+  "species_id": "FISH-FW-000300",
+  "scientific_name": "Puntius bimaculatus",
+  "common_name": "Two-spot barb"
+ },
+ {
+  "species_id": "FISH-FW-000301",
+  "scientific_name": "Puntius amphibius",
+  "common_name": "Amphibious barb"
+ },
+ {
+  "species_id": "FISH-FW-000302",
+  "scientific_name": "Puntius dorsalis",
+  "common_name": "Dorsal barb"
+ },
+ {
+  "species_id": "FISH-FW-000303",
+  "scientific_name": "Puntius fraseri",
+  "common_name": "Fraser barb"
+ },
+ {
+  "species_id": "FISH-FW-000304",
+  "scientific_name": "Puntius jerdoni",
+  "common_name": "Jerdon's barb"
+ },
+ {
+  "species_id": "FISH-FW-000305",
+  "scientific_name": "Puntius melanampyx",
+  "common_name": "Black-spotted barb"
+ },
+ {
+  "species_id": "FISH-FW-000306",
+  "scientific_name": "Puntius sahyadriensis",
+  "common_name": "Sahyadri barb"
+ },
+ {
+  "species_id": "FISH-FW-000307",
+  "scientific_name": "Puntius tambraparniei",
+  "common_name": "Tambraparni barb"
+ },
+ {
+  "species_id": "FISH-FW-000308",
+  "scientific_name": "Puntius titteya",
+  "common_name": "Cherry barb"
+ },
+ {
+  "species_id": "FISH-FW-000309",
+  "scientific_name": "Systomus sarana",
+  "common_name": "Olive barb"
+ },
+ {
+  "species_id": "FISH-FW-000310",
+  "scientific_name": "Systomus sarana subsp.",
+  "common_name": "Olive barb"
+ },
+ {
+  "species_id": "FISH-FW-000311",
+  "scientific_name": "Systomus spilurus",
+  "common_name": "Spotted barb"
+ },
+ {
+  "species_id": "FISH-FW-000312",
+  "scientific_name": "Systomus rubripinnis",
+  "common_name": "Redfin barb"
+ },
+ {
+  "species_id": "FISH-FW-000313",
+  "scientific_name": "Systomus orphoides",
+  "common_name": "Orphoides barb"
+ },
+ {
+  "species_id": "FISH-FW-000314",
+  "scientific_name": "Systomus pleurotaenia",
+  "common_name": "One-striped barb"
+ },
+ {
+  "species_id": "FISH-FW-000315",
+  "scientific_name": "Systomus spilota",
+  "common_name": "Spotted barb"
+ },
+ {
+  "species_id": "FISH-FW-000316",
+  "scientific_name": "Pachypterus atherinoides",
+  "common_name": "Freshwater anchovy"
+ },
+ {
+  "species_id": "FISH-FW-000317",
+  "scientific_name": "Coilia dussumieri",
+  "common_name": "Goldspotted grenadier anchovy"
+ },
+ {
+  "species_id": "FISH-FW-000318",
+  "scientific_name": "Coilia ramcarati",
+  "common_name": "Tapertail anchovy"
+ },
+ {
+  "species_id": "FISH-FW-000319",
+  "scientific_name": "Setipinna taty",
+  "common_name": "Asian anchovy"
+ },
+ {
+  "species_id": "FISH-FW-000320",
+  "scientific_name": "Hilsa ilisha",
+  "common_name": "Hilsa"
+ },
+ {
+  "species_id": "FISH-FW-000321",
+  "scientific_name": "Gudusia chapra",
+  "common_name": "Indian river shad"
+ },
+ {
+  "species_id": "FISH-FW-000322",
+  "scientific_name": "Tenualosa ilisha",
+  "common_name": "Hilsa shad"
+ },
+ {
+  "species_id": "FISH-FW-000323",
+  "scientific_name": "Rastrelliger kanagurta",
+  "common_name": "Indian mackerel"
+ },
+ {
+  "species_id": "FISH-FW-000324",
+  "scientific_name": "Caranx ignobilis",
+  "common_name": "Giant trevally"
+ },
+ {
+  "species_id": "FISH-FW-000325",
+  "scientific_name": "Carangoides malabaricus",
+  "common_name": "Malabar trevally"
+ },
+ {
+  "species_id": "FISH-FW-000326",
+  "scientific_name": "Mugil cephalus",
+  "common_name": "Flathead grey mullet"
+ },
+ {
+  "species_id": "FISH-FW-000327",
+  "scientific_name": "Liza parsia",
+  "common_name": "Goldspot mullet"
+ },
+ {
+  "species_id": "FISH-FW-000328",
+  "scientific_name": "Liza tade",
+  "common_name": "Tade mullet"
+ },
+ {
+  "species_id": "FISH-FW-000329",
+  "scientific_name": "Lutjanus argentimaculatus",
+  "common_name": "Mangrove red snapper"
+ },
+ {
+  "species_id": "FISH-FW-000330",
+  "scientific_name": "Lutjanus fulviflamma",
+  "common_name": "Dory snapper"
+ },
+ {
+  "species_id": "FISH-FW-000331",
+  "scientific_name": "Epinephelus coioides",
+  "common_name": "Orange-spotted grouper"
+ },
+ {
+  "species_id": "FISH-FW-000332",
+  "scientific_name": "Epinephelus malabaricus",
+  "common_name": "Malabar grouper"
+ },
+ {
+  "species_id": "FISH-FW-000333",
+  "scientific_name": "Lates calcarifer",
+  "common_name": "Barramundi"
+ },
+ {
+  "species_id": "FISH-FW-000334",
+  "scientific_name": "Channa diplogramma",
+  "common_name": "Malabar snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000335",
+  "scientific_name": "Channa pseudomarulius",
+  "common_name": "False giant snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000336",
+  "scientific_name": "Channa harcourtbutleri",
+  "common_name": "Sri Lankan snakehead"
+ },
+ {
+  "species_id": "FISH-FW-000337",
+  "scientific_name": "Osteochilus hasselti",
+  "common_name": "Hasselt's carp"
+ },
+ {
+  "species_id": "FISH-FW-000338",
+  "scientific_name": "Osteochilus waandersii",
+  "common_name": "Waanders's carp"
+ },
+ {
+  "species_id": "FISH-FW-000339",
+  "scientific_name": "Osteochilus vittatus",
+  "common_name": "Bonylip barb"
+ },
+ {
+  "species_id": "FISH-FW-000340",
+  "scientific_name": "Rasbora daniconius",
+  "common_name": "Striped rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000341",
+  "scientific_name": "Rasbora rasbora",
+  "common_name": "Scissortail rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000342",
+  "scientific_name": "Rasbora caverii",
+  "common_name": "Cavery rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000343",
+  "scientific_name": "Rasbora labiosa",
+  "common_name": "Labiosa rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000344",
+  "scientific_name": "Rasbora neilgherriensis",
+  "common_name": "Nilgiri rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000345",
+  "scientific_name": "Rasbora elanga",
+  "common_name": "Elanga"
+ },
+ {
+  "species_id": "FISH-FW-000346",
+  "scientific_name": "Rasbora buchanani",
+  "common_name": "Buchanan's rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000347",
+  "scientific_name": "Rasbora trilineata",
+  "common_name": "Scissortail rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000348",
+  "scientific_name": "Chela laubuca",
+  "common_name": "Hatchetfish Chela"
+ },
+ {
+  "species_id": "FISH-FW-000349",
+  "scientific_name": "Salmophasia bacaila",
+  "common_name": "Razorbelly minnow"
+ },
+ {
+  "species_id": "FISH-FW-000350",
+  "scientific_name": "Esomus danricus",
+  "common_name": "Flying barb"
+ },
+ {
+  "species_id": "FISH-FW-000351",
+  "scientific_name": "Parluciosoma daniconius",
+  "common_name": "Striped rasbora"
+ },
+ {
+  "species_id": "FISH-FW-000352",
+  "scientific_name": "Acanthophthalmus anguillaris",
+  "common_name": "Loach"
+ },
+ {
+  "species_id": "FISH-FW-000353",
+  "scientific_name": "Ctenopoma acutirostre",
+  "common_name": "Spotted climbing perch"
+ },
+ {
+  "species_id": "FISH-FW-000354",
+  "scientific_name": "Pangasianodon hypophthalmus",
+  "common_name": "Iridescent shark catfish"
+ },
+ {
+  "species_id": "FISH-FW-000355",
+  "scientific_name": "Pangasius pangasius",
+  "common_name": "Pangasius catfish"
+ },
+ {
+  "species_id": "FISH-FW-000356",
+  "scientific_name": "Pangasius bocourti",
+  "common_name": "Bocourti catfish"
+ },
+ {
+  "species_id": "FISH-FW-000357",
+  "scientific_name": "Clarias macrocephalus",
+  "common_name": "Bighead catfish"
+ },
+ {
+  "species_id": "FISH-FW-000358",
+  "scientific_name": "Clarias dussumieri",
+  "common_name": "Malabar walking catfish"
+ },
+ {
+  "species_id": "FISH-FW-000359",
+  "scientific_name": "Clarias dayi",
+  "common_name": "Day's catfish"
+ },
+ {
+  "species_id": "FISH-FW-000360",
+  "scientific_name": "Mystus tengara",
+  "common_name": "Tengara catfish Tengara"
+ },
+ {
+  "species_id": "FISH-FW-000361",
+  "scientific_name": "Mystus vittatus",
+  "common_name": "Striped dwarf catfish"
+ },
+ {
+  "species_id": "FISH-FW-000362",
+  "scientific_name": "Mystus cavasius",
+  "common_name": "Gangetic mystus Tengra"
+ },
+ {
+  "species_id": "FISH-FW-000363",
+  "scientific_name": "Mystus seenghala",
+  "common_name": "Giant river catfish"
+ },
+ {
+  "species_id": "FISH-FW-000364",
+  "scientific_name": "Mystus bleekeri",
+  "common_name": "Bleeker's catfish"
+ },
+ {
+  "species_id": "FISH-FW-000365",
+  "scientific_name": "Mystus menoni",
+  "common_name": "Menon's catfish"
+ },
+ {
+  "species_id": "FISH-FW-000366",
+  "scientific_name": "Mystus gulio",
+  "common_name": "Long-whiskered catfish"
+ },
+ {
+  "species_id": "FISH-FW-000367",
+  "scientific_name": "Mystus armatus",
+  "common_name": "Armed catfish"
+ },
+ {
+  "species_id": "FISH-FW-000368",
+  "scientific_name": "Mystus carcio",
+  "common_name": "Carcio catfish"
+ },
+ {
+  "species_id": "FISH-FW-000369",
+  "scientific_name": "Mystus keletius",
+  "common_name": "Keletius catfish"
+ },
+ {
+  "species_id": "FISH-FW-000370",
+  "scientific_name": "Mystus malabaricus",
+  "common_name": "Malabar mystus"
+ },
+ {
+  "species_id": "FISH-FW-000371",
+  "scientific_name": "Mystus montanus",
+  "common_name": "Mountain mystus"
+ },
+ {
+  "species_id": "FISH-FW-000372",
+  "scientific_name": "Sperata aor",
+  "common_name": "Long-whiskered catfish Aor"
+ },
+ {
+  "species_id": "FISH-FW-000373",
+  "scientific_name": "Sperata seenghala",
+  "common_name": "Giant river catfish"
+ },
+ {
+  "species_id": "FISH-FW-000374",
+  "scientific_name": "Rita rita",
+  "common_name": "Rita catfish Rita"
+ },
+ {
+  "species_id": "FISH-FW-000375",
+  "scientific_name": "Rita gogra",
+  "common_name": "Gogra catfish"
+ },
+ {
+  "species_id": "FISH-FW-000376",
+  "scientific_name": "Rita pavimentata",
+  "common_name": "Pavement catfish"
+ },
+ {
+  "species_id": "FISH-FW-000377",
+  "scientific_name": "Rita chrysea",
+  "common_name": "Golden rita"
+ },
+ {
+  "species_id": "FISH-FW-000378",
+  "scientific_name": "Clupisoma garua",
+  "common_name": "Garua bacha Garua"
+ },
+ {
+  "species_id": "FISH-FW-000379",
+  "scientific_name": "Clupisoma montana",
+  "common_name": "Mountain bacha"
+ },
+ {
+  "species_id": "FISH-FW-000380",
+  "scientific_name": "Clupisoma naziri",
+  "common_name": "Naziri bacha"
+ },
+ {
+  "species_id": "FISH-FW-000381",
+  "scientific_name": "Eutropiichthys vacha",
+  "common_name": "Batcha catfish Vacha"
+ },
+ {
+  "species_id": "FISH-FW-000382",
+  "scientific_name": "Eutropiichthys murius",
+  "common_name": "Murius vacha"
+ },
+ {
+  "species_id": "FISH-FW-000383",
+  "scientific_name": "Eutropiichthys goongwaree",
+  "common_name": "Goongwaree catfish"
+ },
+ {
+  "species_id": "FISH-FW-000384",
+  "scientific_name": "Pseudeutropius atherinoides",
+  "common_name": "Puffer catfish"
+ },
+ {
+  "species_id": "FISH-FW-000385",
+  "scientific_name": "Proeutropiichthys taakree",
+  "common_name": "Taakree catfish"
+ },
+ {
+  "species_id": "FISH-FW-000386",
+  "scientific_name": "Neotropius atherinoides",
+  "common_name": "Indian shovelmouth catfish"
+ },
+ {
+  "species_id": "FISH-FW-000387",
+  "scientific_name": "Pterocryptis indicus",
+  "common_name": "Indian silurid"
+ },
+ {
+  "species_id": "FISH-FW-000388",
+  "scientific_name": "Pterocryptis wynaadensis",
+  "common_name": "Wynaad silurid"
+ },
+ {
+  "species_id": "FISH-FW-000389",
+  "scientific_name": "Pterocryptis cochinchinensis",
+  "common_name": "Wynaad silurid"
+ },
+ {
+  "species_id": "FISH-FW-000390",
+  "scientific_name": "Kryptopterus macrocephalus",
+  "common_name": "Asian glass catfish"
+ },
+ {
+  "species_id": "FISH-FW-000391",
+  "scientific_name": "Kryptopterus cryptopterus",
+  "common_name": "Glass catfish"
+ },
+ {
+  "species_id": "FISH-FW-000392",
+  "scientific_name": "Sarotherodon galilaeus",
+  "common_name": "Galilaeus tilapia"
+ },
+ {
+  "species_id": "FISH-FW-000393",
+  "scientific_name": "Barbodes gonionotus",
+  "common_name": "Java barb"
+ },
+ {
+  "species_id": "FISH-FW-000394",
+  "scientific_name": "Hypophthalmichthys molitrix",
+  "common_name": "Silver carp"
+ },
+ {
+  "species_id": "FISH-FW-000395",
+  "scientific_name": "Mylopharyngodon piceus",
+  "common_name": "Black carp"
+ },
+ {
+  "species_id": "FISH-IN-CARP-01",
+  "scientific_name": "Cirrhinus mrigala",
+  "common_name": "Mrigal Carp"
+ },
+ {
+  "species_id": "FISH-IN-CATFISH-01",
+  "scientific_name": "Wallago attu",
+  "common_name": "Wallago (Boal)"
+ },
+ {
+  "species_id": "FISH-IN-COASTAL-01",
+  "scientific_name": "Lates calcarifer",
+  "common_name": "Asian Sea Bass (Barramundi / Bhetki)"
+ },
+ {
+  "species_id": "FISH-IN-MAHSEER-01",
+  "scientific_name": "Tor putitora",
+  "common_name": "Golden Mahseer"
+ },
+ {
+  "species_id": "FISH-IN-MAHSEER-02",
+  "scientific_name": "Tor khudree",
+  "common_name": "Deccan Mahseer"
+ },
+ {
+  "species_id": "FISH-IN-TROUT-01",
+  "scientific_name": "Salmo trutta",
+  "common_name": "Brown Trout"
+ }
+]

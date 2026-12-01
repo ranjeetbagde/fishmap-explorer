@@ -1,0 +1,93 @@
+{
+ "FISH-FW-000003": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/262373223/medium.jpeg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/262373223/square.jpeg",
+  "file": "square.jpeg",
+  "artist": "Nilanjan Mukherjee, some rights reserved (CC BY-NC), uploaded by Nilanjan Mukherjee",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000011": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/592751032/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/592751032/square.jpg",
+  "file": "square.jpg",
+  "artist": "Dr Md Abdul Mannan, some rights reserved (CC BY-NC), uploaded by Dr Md Abdul Mannan",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000016": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/499984588/medium.jpeg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/499984588/square.jpeg",
+  "file": "square.jpeg",
+  "artist": "Ankur Nandi, some rights reserved (CC BY), uploaded by Ankur Nandi",
+  "license": "cc-by"
+ },
+ "FISH-FW-000020": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/103123145/medium.jpeg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/103123145/square.jpeg",
+  "file": "square.jpeg",
+  "artist": "sumanjumani, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000088": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/723468884/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/723468884/square.jpg",
+  "file": "square.jpg",
+  "artist": "Aiman Azmi, some rights reserved (CC BY-NC-SA), uploaded by Aiman Azmi",
+  "license": "cc-by-nc-sa"
+ },
+ "FISH-FW-000119": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/109291299/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/109291299/square.jpg",
+  "file": "square.jpg",
+  "artist": "steveshi, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000122": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59648651/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/59648651/square.jpg",
+  "file": "square.jpg",
+  "artist": "Aan_an_Adventure, some rights reserved (CC BY-NC), uploaded by Aan_an_Adventure",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000144": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/361263474/medium.jpeg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/361263474/square.jpeg",
+  "file": "square.jpeg",
+  "artist": "Виктория, some rights reserved (CC BY-NC), uploaded by Виктория",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000163": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/33305798/medium.jpeg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/33305798/square.jpeg",
+  "file": "square.jpeg",
+  "artist": "Temjen, some rights reserved (CC BY-NC), uploaded by Temjen",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000189": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/57440220/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/57440220/square.jpg",
+  "file": "square.jpg",
+  "artist": "Rohit, some rights reserved (CC BY-SA), uploaded by Rohit",
+  "license": "cc-by-sa"
+ },
+ "FISH-FW-000218": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/608302202/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/608302202/square.jpg",
+  "file": "square.jpg",
+  "artist": "no rights reserved, uploaded by Aditya Khawas",
+  "license": "cc0"
+ },
+ "FISH-FW-000261": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/549870948/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/549870948/square.jpg",
+  "file": "square.jpg",
+  "artist": "sharkdevotee, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc"
+ },
+ "FISH-FW-000381": {
+  "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/569405786/medium.jpg",
+  "page": "https://inaturalist-open-data.s3.amazonaws.com/photos/569405786/square.jpg",
+  "file": "square.jpg",
+  "artist": "Sajid Al Rafi, some rights reserved (CC BY-NC), uploaded by Sajid Al Rafi",
+  "license": "cc-by-nc"
+ }
+}

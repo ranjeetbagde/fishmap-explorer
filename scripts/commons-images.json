@@ -1,0 +1,737 @@
+{
+ "FISH-FW-000001": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aborichthys_elongatus.jpg/960px-Aborichthys_elongatus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aborichthys_elongatus.jpg",
+  "file": "Aborichthys elongatus.jpg",
+  "artist": "Ryan Thoni",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000008": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/92/Gobius_griseus_Ford_63.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gobius_griseus_Ford_63.jpg",
+  "file": "Gobius griseus Ford 63.jpg",
+  "artist": "George Henry Ford",
+  "license": "Public domain"
+ },
+ "FISH-FW-000009": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chiselmouth.jpg/960px-Chiselmouth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chiselmouth.jpg",
+  "file": "Chiselmouth.jpg",
+  "artist": "Tom Nelson/from FishBase",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000013": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Brycinus_schoutedeni.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brycinus_schoutedeni.jpg",
+  "file": "Brycinus schoutedeni.jpg",
+  "artist": "Boulenger, George Albert, 1858-1937",
+  "license": "Public domain"
+ },
+ "FISH-FW-000024": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Aspidoparia_morar_Achilles_146.jpg/960px-Aspidoparia_morar_Achilles_146.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aspidoparia_morar_Achilles_146.jpg",
+  "file": "Aspidoparia morar Achilles 146.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000026": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bronze_age_%28Early%29_flint_barb_and_tang_arrowhead_%28FindID_764624%29.jpg/960px-Bronze_age_%28Early%29_flint_barb_and_tang_arrowhead_%28FindID_764624%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bronze_age_(Early)_flint_barb_and_tang_arrowhead_(FindID_764624).jpg",
+  "file": "Bronze age (Early) flint barb and tang arrowhead (FindID 764624).jpg",
+  "artist": "The Portable Antiquities Scheme, Kevin Leahy, 2016-01-28 19:05:49",
+  "license": "CC BY 2.0"
+ },
+ "FISH-FW-000027": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ambassis_macleayi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ambassis_macleayi.jpg",
+  "file": "Ambassis macleayi.jpg",
+  "artist": "Frank M. Greco",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000028": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ambassis_nama_Ford_14.jpg/960px-Ambassis_nama_Ford_14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ambassis_nama_Ford_14.jpg",
+  "file": "Ambassis nama Ford 14.jpg",
+  "artist": "George Henry Ford",
+  "license": "Public domain"
+ },
+ "FISH-FW-000029": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ambassidae_Ambassis_dussumieri_1.jpg/960px-Ambassidae_Ambassis_dussumieri_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ambassidae_Ambassis_dussumieri_1.jpg",
+  "file": "Ambassidae Ambassis dussumieri 1.jpg",
+  "artist": "NasserHalaweh",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000030": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Apogon_nigripinnis_Ford_16.jpg/960px-Apogon_nigripinnis_Ford_16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apogon_nigripinnis_Ford_16.jpg",
+  "file": "Apogon nigripinnis Ford 16.jpg",
+  "artist": "George Henry Ford",
+  "license": "Public domain"
+ },
+ "FISH-FW-000035": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Coast_watch_%281979%29_%2820658975685%29.jpg/960px-Coast_watch_%281979%29_%2820658975685%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coast_watch_(1979)_(20658975685).jpg",
+  "file": "Coast watch (1979) (20658975685).jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions"
+ },
+ "FISH-FW-000059": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Barb_Wire_Bokeh_%2826421319758%29.jpg/960px-Barb_Wire_Bokeh_%2826421319758%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barb_Wire_Bokeh_(26421319758).jpg",
+  "file": "Barb Wire Bokeh (26421319758).jpg",
+  "artist": "David Geitgey Sierralupe from Eugene, Oregon",
+  "license": "CC BY 2.0"
+ },
+ "FISH-FW-000064": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Escudo_Her%C3%A1ldico_Apellido_Botero.jpg/960px-Escudo_Her%C3%A1ldico_Apellido_Botero.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Escudo_Her%C3%A1ldico_Apellido_Botero.jpg",
+  "file": "Escudo Heráldico Apellido Botero.jpg",
+  "artist": "Tienda Heráldica\nCamino Viejo de Málaga, 43D\n29700 Vélez-Málaga, Málaga (Spain)\nPhone: (+34) 95 234 17 18\nPhone / Whatsa",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000066": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ticto_barb_specimen_from_chhattisgarh.jpg/960px-Ticto_barb_specimen_from_chhattisgarh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ticto_barb_specimen_from_chhattisgarh.jpg",
+  "file": "Ticto barb specimen from chhattisgarh.jpg",
+  "artist": "Centralindianbirds",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000068": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Puntius_sarana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puntius_sarana.jpg",
+  "file": "Puntius sarana.jpg",
+  "artist": "Nilesh Heda",
+  "license": "Public domain"
+ },
+ "FISH-FW-000069": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pethia_gelius.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pethia_gelius.jpg",
+  "file": "Pethia gelius.jpg",
+  "artist": "Frank M. Greco",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000073": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Barbus_amphibius_Mintern_142.jpg/960px-Barbus_amphibius_Mintern_142.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_amphibius_Mintern_142.jpg",
+  "file": "Barbus amphibius Mintern 142.jpg",
+  "artist": "R. Minter",
+  "license": "Public domain"
+ },
+ "FISH-FW-000074": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Foto_Bata.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Foto_Bata.png",
+  "file": "Foto Bata.png",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain"
+ },
+ "FISH-FW-000080": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Barbus_sarana_Achilles_136.jpg/960px-Barbus_sarana_Achilles_136.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_sarana_Achilles_136.jpg",
+  "file": "Barbus sarana Achilles 136.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000084": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Batasio_fasciolatus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Batasio_fasciolatus.jpg",
+  "file": "Batasio fasciolatus.jpg",
+  "artist": "Greco, Frank M.",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000085": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Batasio_tengana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Batasio_tengana.jpg",
+  "file": "Batasio tengana.jpg",
+  "artist": "",
+  "license": "Public domain"
+ },
+ "FISH-FW-000087": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Betta_splendens_male_with_bubble_nest.jpg/960px-Betta_splendens_male_with_bubble_nest.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Betta_splendens_male_with_bubble_nest.jpg",
+  "file": "Betta splendens male with bubble nest.jpg",
+  "artist": "ErgoSum88",
+  "license": "Public domain"
+ },
+ "FISH-FW-000095": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Colisa_fasciata_BLOCH.jpg/960px-Colisa_fasciata_BLOCH.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colisa_fasciata_BLOCH.jpg",
+  "file": "Colisa fasciata BLOCH.jpg",
+  "artist": "Marcus Elieser Bloch (1723–1799)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000100": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Celestial_pearl_danio_%28male%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celestial_pearl_danio_(male).jpg",
+  "file": "Celestial pearl danio (male).jpg",
+  "artist": "Pseudogastromyzon",
+  "license": "Public domain"
+ },
+ "FISH-FW-000102": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Zebrafisch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zebrafisch.jpg",
+  "file": "Zebrafisch.jpg",
+  "artist": "Azul",
+  "license": "Copyrighted free use"
+ },
+ "FISH-FW-000103": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/WInd_Rose_Aguiar.png/960px-WInd_Rose_Aguiar.png",
+  "page": "https://commons.wikimedia.org/wiki/File:WInd_Rose_Aguiar.png",
+  "file": "WInd Rose Aguiar.png",
+  "artist": "Alvesgaspar",
+  "license": "CC BY 2.5"
+ },
+ "FISH-FW-000112": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/FMIB_35500_Cyprinus_carpio_var_specularis_--_Carpa_a_specchi.jpeg/960px-FMIB_35500_Cyprinus_carpio_var_specularis_--_Carpa_a_specchi.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMIB_35500_Cyprinus_carpio_var_specularis_--_Carpa_a_specchi.jpeg",
+  "file": "FMIB 35500 Cyprinus carpio var specularis -- Carpa a specchi.jpeg",
+  "artist": "Felice Supino",
+  "license": "Public domain"
+ },
+ "FISH-FW-000113": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cyprinus_carpio_carpio.jpg/960px-Cyprinus_carpio_carpio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_carpio.jpg",
+  "file": "Cyprinus carpio carpio.jpg",
+  "artist": "Bidgee",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000126": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Acosmeryx_naga_MHNT_CUT_2010_0_95_Sa_Pa%2C_L%C3%A0o_Cai%2C_Vi%C3%AAt_Nam%2C_male_dorsal.jpg/960px-Acosmeryx_naga_MHNT_CUT_2010_0_95_Sa_Pa%2C_L%C3%A0o_Cai%2C_Vi%C3%AAt_Nam%2C_male_dorsal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Acosmeryx_naga_MHNT_CUT_2010_0_95_Sa_Pa,_L%C3%A0o_Cai,_Vi%C3%AAt_Nam,_male_dorsal.jpg",
+  "file": "Acosmeryx naga MHNT CUT 2010 0 95 Sa Pa, Lào Cai, Viêt Nam, male dorsal.jpg",
+  "artist": "Didier Descouens",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000128": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DSC_0039_copy.jpg/960px-DSC_0039_copy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC_0039_copy.jpg",
+  "file": "DSC 0039 copy.jpg",
+  "artist": "Anisoneura",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000134": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Aquatic_life_%281920%29_%2819560346249%29.jpg/960px-Aquatic_life_%281920%29_%2819560346249%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aquatic_life_(1920)_(19560346249).jpg",
+  "file": "Aquatic life (1920) (19560346249).jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions"
+ },
+ "FISH-FW-000140": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Channa_stewartii.jpg/960px-Channa_stewartii.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Channa_stewartii.jpg",
+  "file": "Channa stewartii.jpg",
+  "artist": "George Henry Ford (1809–1876)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000145": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/ClownLoachesWithIch2.JPG/960px-ClownLoachesWithIch2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:ClownLoachesWithIch2.JPG",
+  "file": "ClownLoachesWithIch2.JPG",
+  "artist": "ML5 at English Wikipedia",
+  "license": "Public domain"
+ },
+ "FISH-FW-000150": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pangio_pangia.jpg/960px-Pangio_pangia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pangio_pangia.jpg",
+  "file": "Pangio pangia.jpg",
+  "artist": "Beta Mahatvaraj",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000151": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Pangio_kuhlii.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pangio_kuhlii.jpg",
+  "file": "Pangio kuhlii.jpg",
+  "artist": "User:Louie",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000165": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Filogenia_astacidea.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Filogenia_astacidea.png",
+  "file": "Filogenia astacidea.png",
+  "artist": "Keith A. Crandall and Sammy De Grave",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000172": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Horabagrus_nigricollaris.jpg/960px-Horabagrus_nigricollaris.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horabagrus_nigricollaris.jpg",
+  "file": "Horabagrus nigricollaris.jpg",
+  "artist": "Beta Mahatvaraj",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000176": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Callichrous_malabaricus_Mintern_111.jpg/960px-Callichrous_malabaricus_Mintern_111.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Callichrous_malabaricus_Mintern_111.jpg",
+  "file": "Callichrous malabaricus Mintern 111.jpg",
+  "artist": "R. Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000187": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mii-dera_Otsu_Shiga_pref01s5s4592.jpg/960px-Mii-dera_Otsu_Shiga_pref01s5s4592.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mii-dera_Otsu_Shiga_pref01s5s4592.jpg",
+  "file": "Mii-dera Otsu Shiga pref01s5s4592.jpg",
+  "artist": "663highland",
+  "license": "CC BY 2.5"
+ },
+ "FISH-FW-000195": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bagarius_bagarius_Pakistan_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bagarius_bagarius_Pakistan_1.jpg",
+  "file": "Bagarius bagarius Pakistan 1.jpg",
+  "artist": "Hamid Badar Osmany",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000198": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Euglyptosternum_lineatum_Griesbach_116.jpg/960px-Euglyptosternum_lineatum_Griesbach_116.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Euglyptosternum_lineatum_Griesbach_116.jpg",
+  "file": "Euglyptosternum lineatum Griesbach 116.jpg",
+  "artist": "C.L. Griesbach",
+  "license": "Public domain"
+ },
+ "FISH-FW-000199": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Glyptosternum_madraspatanum_Griesbach_116.jpg/960px-Glyptosternum_madraspatanum_Griesbach_116.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glyptosternum_madraspatanum_Griesbach_116.jpg",
+  "file": "Glyptosternum madraspatanum Griesbach 116.jpg",
+  "artist": "C.L. Griesbach",
+  "license": "Public domain"
+ },
+ "FISH-FW-000200": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Glyptosternum_trilineatum_Griesbach_116.jpg/960px-Glyptosternum_trilineatum_Griesbach_116.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glyptosternum_trilineatum_Griesbach_116.jpg",
+  "file": "Glyptosternum trilineatum Griesbach 116.jpg",
+  "artist": "C.L. Griesbach",
+  "license": "Public domain"
+ },
+ "FISH-FW-000204": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sosnowiec%2C_Ulica_Ma%C5%82achowskiego%2C_10.11.2024%2C_KsP_060.jpg/960px-Sosnowiec%2C_Ulica_Ma%C5%82achowskiego%2C_10.11.2024%2C_KsP_060.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sosnowiec,_Ulica_Ma%C5%82achowskiego,_10.11.2024,_KsP_060.jpg",
+  "file": "Sosnowiec, Ulica Małachowskiego, 10.11.2024, KsP 060.jpg",
+  "artist": "Krzysztof Popławski",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000206": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Nangra_ichthya.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nangra_ichthya.jpg",
+  "file": "Nangra ichthya.jpg",
+  "artist": "Nilesh Heda",
+  "license": "Public domain"
+ },
+ "FISH-FW-000207": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sisor_rabdophorus_Hardwicke.jpg/960px-Sisor_rabdophorus_Hardwicke.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sisor_rabdophorus_Hardwicke.jpg",
+  "file": "Sisor rabdophorus Hardwicke.jpg",
+  "artist": "Thomas Hardwicke",
+  "license": "Public domain"
+ },
+ "FISH-FW-000212": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pseudecheneis_sulcatus_Griesbach_116.jpg/960px-Pseudecheneis_sulcatus_Griesbach_116.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pseudecheneis_sulcatus_Griesbach_116.jpg",
+  "file": "Pseudecheneis sulcatus Griesbach 116.jpg",
+  "artist": "C.L. Griesbach",
+  "license": "Public domain"
+ },
+ "FISH-FW-000216": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jisin_u0.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jisin_u0.jpg",
+  "file": "Jisin u0.jpg",
+  "artist": "Frank M. Greco",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000226": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Barbus_musullah_Sykes.jpg/960px-Barbus_musullah_Sykes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_musullah_Sykes.jpg",
+  "file": "Barbus musullah Sykes.jpg",
+  "artist": "J. Swaine (artist)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000241": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Parachanna_africana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parachanna_africana.jpg",
+  "file": "Parachanna africana.jpg",
+  "artist": "Boulenger, George Albert, 1858-1937",
+  "license": "Public domain"
+ },
+ "FISH-FW-000245": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Painted_Indian_Glassy_Fish.jpg/960px-Painted_Indian_Glassy_Fish.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Painted_Indian_Glassy_Fish.jpg",
+  "file": "Painted Indian Glassy Fish.jpg",
+  "artist": "w:en:User:Quatermass",
+  "license": "Public domain"
+ },
+ "FISH-FW-000265": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Stamp_of_Tanzania_-_1967_-_Colnect_264718_-_Barred_Mudskipper_Periophthalmus_sobrinus.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Tanzania_-_1967_-_Colnect_264718_-_Barred_Mudskipper_Periophthalmus_sobrinus.jpeg",
+  "file": "Stamp of Tanzania - 1967 - Colnect 264718 - Barred Mudskipper Periophthalmus sobrinus.jpeg",
+  "artist": "Post of Tanzania",
+  "license": "Public domain"
+ },
+ "FISH-FW-000271": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bumblebee_goby_%28Brachygobius_doriae%29.jpg/960px-Bumblebee_goby_%28Brachygobius_doriae%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bumblebee_goby_(Brachygobius_doriae).jpg",
+  "file": "Bumblebee goby (Brachygobius doriae).jpg",
+  "artist": "JSutton93",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000274": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mastacembelus_pancalus_Ford_72.jpg/960px-Mastacembelus_pancalus_Ford_72.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mastacembelus_pancalus_Ford_72.jpg",
+  "file": "Mastacembelus pancalus Ford 72.jpg",
+  "artist": "George Henry Ford",
+  "license": "Public domain"
+ },
+ "FISH-FW-000276": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Macrognathus_aral.jpg/960px-Macrognathus_aral.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Macrognathus_aral.jpg",
+  "file": "Macrognathus aral.jpg",
+  "artist": "Nilesh Heda",
+  "license": "Public domain"
+ },
+ "FISH-FW-000304": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Barbus_jerdoni_Mintern_138.jpg/960px-Barbus_jerdoni_Mintern_138.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_jerdoni_Mintern_138.jpg",
+  "file": "Barbus jerdoni Mintern 138.jpg",
+  "artist": "R. Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000310": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Puntius_sarana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puntius_sarana.jpg",
+  "file": "Puntius sarana.jpg",
+  "artist": "Nilesh Heda",
+  "license": "Public domain"
+ },
+ "FISH-FW-000314": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/Breeder_and_sportsman_%281899%29_%2820415272331%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Breeder_and_sportsman_(1899)_(20415272331).jpg",
+  "file": "Breeder and sportsman (1899) (20415272331).jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions"
+ },
+ "FISH-FW-000315": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rasbo_argyr_080518_9287_tdp.jpg/960px-Rasbo_argyr_080518_9287_tdp.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasbo_argyr_080518_9287_tdp.jpg",
+  "file": "Rasbo argyr 080518 9287 tdp.jpg",
+  "artist": "W.A. Djatmiko (Wie146)",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000335": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Channa_marulius.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Channa_marulius.jpg",
+  "file": "Channa marulius.jpg",
+  "artist": "Ianaré Sévi",
+  "license": "Public domain"
+ },
+ "FISH-FW-000336": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Channa_harcourtbutleri.jpg/960px-Channa_harcourtbutleri.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Channa_harcourtbutleri.jpg",
+  "file": "Channa harcourtbutleri.jpg",
+  "artist": "Nativeplants garden",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000344": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rasbora_neilgherriensis_Achilles_146.jpg/960px-Rasbora_neilgherriensis_Achilles_146.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasbora_neilgherriensis_Achilles_146.jpg",
+  "file": "Rasbora neilgherriensis Achilles 146.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000345": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rasbora_elanga_Achilles_146.jpg/960px-Rasbora_elanga_Achilles_146.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasbora_elanga_Achilles_146.jpg",
+  "file": "Rasbora elanga Achilles 146.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000348": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Perilampus_laubuca_Mintern_151.jpg/960px-Perilampus_laubuca_Mintern_151.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Perilampus_laubuca_Mintern_151.jpg",
+  "file": "Perilampus laubuca Mintern 151.jpg",
+  "artist": "Robert Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000351": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Stamp_of_Indonesia_-_1983_-_Colnect_256019_-_Brilliant_Rasbora_Rasbora_einthoveni.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_1983_-_Colnect_256019_-_Brilliant_Rasbora_Rasbora_einthoveni.jpeg",
+  "file": "Stamp of Indonesia - 1983 - Colnect 256019 - Brilliant Rasbora Rasbora einthoveni.jpeg",
+  "artist": "Post of Indonesia",
+  "license": "Public domain"
+ },
+ "FISH-FW-000352": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ken_Loach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ken_Loach.jpg",
+  "file": "Ken Loach.jpg",
+  "artist": "en:User:Ozgurgerilla",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000358": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Eatta_or_koori.jpg/960px-Eatta_or_koori.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eatta_or_koori.jpg",
+  "file": "Eatta or koori.jpg",
+  "artist": "Ranjith-chemmad at Malayalam Wikipedia",
+  "license": "Public domain"
+ },
+ "FISH-FW-000359": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Eatta_or_koori.jpg/960px-Eatta_or_koori.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eatta_or_koori.jpg",
+  "file": "Eatta or koori.jpg",
+  "artist": "Ranjith-chemmad at Malayalam Wikipedia",
+  "license": "Public domain"
+ },
+ "FISH-FW-000363": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sperata_seenghala_head_dorsal_view.jpg/960px-Sperata_seenghala_head_dorsal_view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sperata_seenghala_head_dorsal_view.jpg",
+  "file": "Sperata seenghala head dorsal view.jpg",
+  "artist": "Staticd",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000364": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Pseudoplatystoma_Species.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pseudoplatystoma_Species.jpg",
+  "file": "Pseudoplatystoma Species.jpg",
+  "artist": "L.F. Carvalho-Costa, N.M. Piorski, S.C. Willis, P.M. Galetti, G. Ortí",
+  "license": "CC0"
+ },
+ "FISH-FW-000367": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macrones_armatus_Mintern_101.jpg/960px-Macrones_armatus_Mintern_101.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Macrones_armatus_Mintern_101.jpg",
+  "file": "Macrones armatus Mintern 101.jpg",
+  "artist": "Robert Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000371": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mystus_montanus.jpg/960px-Mystus_montanus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mystus_montanus.jpg",
+  "file": "Mystus montanus.jpg",
+  "artist": "Ashwin Viswanathan",
+  "license": "CC BY 4.0"
+ },
+ "FISH-FW-000374": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rita_-_Queen_of_Speed_%28Alton_Towers%29_03.jpg/960px-Rita_-_Queen_of_Speed_%28Alton_Towers%29_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rita_-_Queen_of_Speed_(Alton_Towers)_03.jpg",
+  "file": "Rita - Queen of Speed (Alton Towers) 03.jpg",
+  "artist": "rogerbarker2 https://www.flickr.com/photos/rogerbarker/",
+  "license": "CC BY 2.0"
+ },
+ "FISH-FW-000376": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rita_pavimentata_Mintern_103.jpg/960px-Rita_pavimentata_Mintern_103.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rita_pavimentata_Mintern_103.jpg",
+  "file": "Rita pavimentata Mintern 103.jpg",
+  "artist": "Robert Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000378": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Clupisoma_garua_Thomas.jpg/960px-Clupisoma_garua_Thomas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clupisoma_garua_Thomas.jpg",
+  "file": "Clupisoma garua Thomas.jpg",
+  "artist": "Henry Sullivan Thomas",
+  "license": "Public domain"
+ },
+ "FISH-FW-000382": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pseudotropius_murius_Mintern_108.jpg/960px-Pseudotropius_murius_Mintern_108.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pseudotropius_murius_Mintern_108.jpg",
+  "file": "Pseudotropius murius Mintern 108.jpg",
+  "artist": "Robert Mintern",
+  "license": "Public domain"
+ },
+ "FISH-FW-000384": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Neotropius_atherinoides.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neotropius_atherinoides.jpg",
+  "file": "Neotropius atherinoides.jpg",
+  "artist": "Reginald Beavan (1843-1927)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000388": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pterocryptis_wynaadensis_DSCN1434.jpg/960px-Pterocryptis_wynaadensis_DSCN1434.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pterocryptis_wynaadensis_DSCN1434.jpg",
+  "file": "Pterocryptis wynaadensis DSCN1434.jpg",
+  "artist": "Manojk",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000390": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kryptopterus_species_2.jpg/960px-Kryptopterus_species_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kryptopterus_species_2.jpg",
+  "file": "Kryptopterus species 2.jpg",
+  "artist": "Christophe cagé 14:50, 23 June 2007 (UTC)",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000004": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Acanthocobitis_botia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Acanthocobitis_botia.jpg",
+  "file": "Acanthocobitis botia.jpg",
+  "artist": "Frank M. Greco",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000010": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Archiv_f%C3%BCr_Naturgeschichte_%281905%29_%2820337255761%29.jpg/960px-Archiv_f%C3%BCr_Naturgeschichte_%281905%29_%2820337255761%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Archiv_f%C3%BCr_Naturgeschichte_(1905)_(20337255761).jpg",
+  "file": "Archiv für Naturgeschichte (1905) (20337255761).jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions"
+ },
+ "FISH-FW-000025": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Aspidoparia_jaya_%28%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BF%29_-_DSC02525.jpg/960px-Aspidoparia_jaya_%28%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BF%29_-_DSC02525.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aspidoparia_jaya_(%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BF)_-_DSC02525.jpg",
+  "file": "Aspidoparia jaya (পিয়ালি) - DSC02525.jpg",
+  "artist": "JIBON",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000049": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Anacortes_Refinery_31911.JPG/960px-Anacortes_Refinery_31911.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Anacortes_Refinery_31911.JPG",
+  "file": "Anacortes Refinery 31911.JPG",
+  "artist": "Walter Siegmund (talk)",
+  "license": "CC BY 2.5"
+ },
+ "FISH-FW-000055": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/FMIB_46668_Barilius_Bola.jpeg/960px-FMIB_46668_Barilius_Bola.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMIB_46668_Barilius_Bola.jpeg",
+  "file": "FMIB 46668 Barilius Bola.jpeg",
+  "artist": "Henry Sullivan Thomas",
+  "license": "Public domain"
+ },
+ "FISH-FW-000083": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Batasio_fasciolatus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Batasio_fasciolatus.jpg",
+  "file": "Batasio fasciolatus.jpg",
+  "artist": "Greco, Frank M.",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000090": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Colisa_fasciata_BLOCH.jpg/960px-Colisa_fasciata_BLOCH.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colisa_fasciata_BLOCH.jpg",
+  "file": "Colisa fasciata BLOCH.jpg",
+  "artist": "Marcus Elieser Bloch (1723–1799)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000104": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Barbus_chagunio_Achilles_136.jpg/960px-Barbus_chagunio_Achilles_136.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_chagunio_Achilles_136.jpg",
+  "file": "Barbus chagunio Achilles 136.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000138": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Channa_punctata.jpg/960px-Channa_punctata.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Channa_punctata.jpg",
+  "file": "Channa punctata.jpg",
+  "artist": "Anup Sadi",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000158": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Etroplus_canarensis.jpg/960px-Etroplus_canarensis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Etroplus_canarensis.jpg",
+  "file": "Etroplus canarensis.jpg",
+  "artist": "Klaus Rudloff",
+  "license": "CC BY-SA 4.0"
+ },
+ "FISH-FW-000161": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Discognathus_lamta_Achilles_123.jpg/960px-Discognathus_lamta_Achilles_123.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Discognathus_lamta_Achilles_123.jpg",
+  "file": "Discognathus lamta Achilles 123.jpg",
+  "artist": "Achilles",
+  "license": "Public domain"
+ },
+ "FISH-FW-000179": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/FMIB_46670_Labeo_Calbasu.jpeg/960px-FMIB_46670_Labeo_Calbasu.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMIB_46670_Labeo_Calbasu.jpeg",
+  "file": "FMIB 46670 Labeo Calbasu.jpeg",
+  "artist": "Henry Sullivan Thomas",
+  "license": "Public domain"
+ },
+ "FISH-FW-000191": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nandina_domestica_BotGardBln1105Leaves.JPG/960px-Nandina_domestica_BotGardBln1105Leaves.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_BotGardBln1105Leaves.JPG",
+  "file": "Nandina domestica BotGardBln1105Leaves.JPG",
+  "artist": "",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000210": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Erethistes_hara.jpg/960px-Erethistes_hara.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erethistes_hara.jpg",
+  "file": "Erethistes hara.jpg",
+  "artist": "Rejoice Gassah",
+  "license": "CC BY 4.0"
+ },
+ "FISH-FW-000224": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Brandenburger_Tor_nachts.jpg/960px-Brandenburger_Tor_nachts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg",
+  "file": "Brandenburger Tor nachts.jpg",
+  "artist": "Thomas Wolf, www.foto-tw.de",
+  "license": "CC BY-SA 3.0"
+ },
+ "FISH-FW-000231": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Raiamas_bola_Thomas.jpg/960px-Raiamas_bola_Thomas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raiamas_bola_Thomas.jpg",
+  "file": "Raiamas bola Thomas.jpg",
+  "artist": "Henry Sullivan Thomas",
+  "license": "Public domain"
+ },
+ "FISH-FW-000242": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Nandus_nandus.JPG/960px-Nandus_nandus.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nandus_nandus.JPG",
+  "file": "Nandus nandus.JPG",
+  "artist": "Nilesh Heda",
+  "license": "Public domain"
+ },
+ "FISH-FW-000248": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Datnioides_polota.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Datnioides_polota.jpg",
+  "file": "Datnioides polota.jpg",
+  "artist": "Fani Stevanus",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000302": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Barbus_dorsalis_Mintern_142.jpg/960px-Barbus_dorsalis_Mintern_142.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbus_dorsalis_Mintern_142.jpg",
+  "file": "Barbus dorsalis Mintern 142.jpg",
+  "artist": "R. Minter",
+  "license": "Public domain"
+ },
+ "FISH-FW-000316": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/D._Marcus_Elieser_Bloch%27s%2C_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_%2820308359913%29.jpg/960px-D._Marcus_Elieser_Bloch%27s%2C_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_%2820308359913%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:D._Marcus_Elieser_Bloch%27s,_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_(20308359913).jpg",
+  "file": "D. Marcus Elieser Bloch's, ausübenden Arztes zu Berlin ... Oeconomische Naturgeschichte der Fische Deutschlands (20308359913).jpg",
+  "artist": "Berger, Daniel; Berger, F. G.; Bloch, Marcus Elieser; Bodenehr, G.; Bodenehr, George; Buchhandlung der Realschule; Darch",
+  "license": "Public domain"
+ },
+ "FISH-FW-000341": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cyprinus_marginatus_%28Rasbora_rasbora%29_-_Haludar.png/960px-Cyprinus_marginatus_%28Rasbora_rasbora%29_-_Haludar.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprinus_marginatus_(Rasbora_rasbora)_-_Haludar.png",
+  "file": "Cyprinus marginatus (Rasbora rasbora) - Haludar.png",
+  "artist": "Haludar (attrib.)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000349": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Saphu_u2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saphu_u2.jpg",
+  "file": "Saphu u2.jpg",
+  "artist": "Islam, Md. R.",
+  "license": "CC BY 3.0"
+ },
+ "FISH-FW-000361": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mystus_vittatus.jpg/960px-Mystus_vittatus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mystus_vittatus.jpg",
+  "file": "Mystus vittatus.jpg",
+  "artist": "Dmytro Oleksii",
+  "license": "CC BY 4.0"
+ },
+ "FISH-FW-000386": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Neotropius_atherinoides.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neotropius_atherinoides.jpg",
+  "file": "Neotropius atherinoides.jpg",
+  "artist": "Reginald Beavan (1843-1927)",
+  "license": "Public domain"
+ },
+ "FISH-FW-000041": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/AmblypharyngodonMola.png",
+  "page": "https://commons.wikimedia.org/wiki/File:AmblypharyngodonMola.png",
+  "file": "AmblypharyngodonMola.png",
+  "artist": "Sir Francis Day",
+  "license": "Public domain"
+ },
+ "FISH-FW-000205": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gagata_cenia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gagata_cenia.jpg",
+  "file": "Gagata cenia.jpg",
+  "artist": "Day, Francis",
+  "license": "CC BY 2.5"
+ }
+}

@@ -1,0 +1,133 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --primary: #0f766e; /* Deep teal — the single brand accent */
+  --primary-dark: #115e59;
+  --accent: #0d9488; /* Teal 600 */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* MapLibre custom enhancements */
+.maplibregl-map {
+  font-family: inherit;
+}
+
+.maplibregl-popup-content {
+  padding: 0 !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.05) !important;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+/* MapLibre controls — light, flat, matching the theme */
+.maplibregl-ctrl-group {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08) !important;
+  border-radius: 0.75rem !important;
+  overflow: hidden;
+}
+.maplibregl-ctrl-group button {
+  background-color: #ffffff !important;
+}
+.maplibregl-ctrl-group button + button {
+  border-top: 1px solid #e2e8f0 !important;
+}
+/* On mobile the MapLibre zoom/compass control collides with the floating
+   search bar (same top-right corner) and looks clipped — hide it there;
+   pinch-zoom works and the app's own control stack (near-me / reset /
+   layers) stays visible. Desktop keeps the zoom controls. */
+@media (max-width: 767px) {
+  .maplibregl-ctrl-top-right {
+    display: none !important;
+  }
+}
+/* On mobile the fixed bottom nav covers the map's bottom strip, which hid
+   the attribution control behind it — lift the attribution above the nav
+   AND above the raised central Add Spot button (which tops out ~80px).
+   The pill sits higher at bottom-36, so the two never overlap. */
+@media (max-width: 767px) {
+  .maplibregl-ctrl-bottom-right {
+    bottom: 92px !important;
+  }
+}
+/* The attribution background must be fully opaque: at 0.9 alpha, map place
+   labels (e.g. "Surat Thani") showed faintly through it. */
+.maplibregl-ctrl-attrib {
+  background: #ffffff !important;
+  color: #64748b !important;
+  font-size: 10px !important;
+  line-height: 1.4 !important;
+  max-width: min(78vw, 560px);
+}
+.maplibregl-ctrl-attrib a {
+  color: #0f766e !important;
+}
+/* Desktop (1 Dec 2026 fix): keep the attribution on ONE line — at the old
+   560px max-width the ~660px text wrapped so "contributors" sat alone on a
+   second line hard against the bottom edge — and lift it a touch clear of
+   the viewport's bottom edge. The spots pill is raised to bottom-14 on
+   desktop, so the one-line attribution (bottom ~18–34px) never touches it.
+   Mobile keeps the wrapping 78vw attribution + the 92px lift above the
+   bottom nav. */
+@media (min-width: 768px) {
+  .maplibregl-ctrl-attrib {
+    white-space: nowrap;
+    max-width: none;
+  }
+  .maplibregl-ctrl-bottom-right {
+    bottom: 8px !important;
+  }
+}
+
+.maplibregl-popup-close-button {
+  padding: 6px 10px !important;
+  color: #64748b !important;
+  font-size: 16px !important;
+}
+
+/* Custom Pin Pulse Animation */
+@keyframes pinPulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(13, 148, 136, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(13, 148, 136, 0);
+  }
+}
+
+.marker-pulse {
+  animation: pinPulse 2.5s infinite;
+}
+
+/* Smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

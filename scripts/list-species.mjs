@@ -1,0 +1,12 @@
+import { PGlite } from "@electric-sql/pglite";
+import fs from "fs";
+const db = new PGlite("data/pgdata");
+await db.waitReady;
+const res = await db.query("SELECT species_id, scientific_name, common_name FROM fish_species ORDER BY species_id");
+console.log("TOTAL", res.rows.length);
+fs.writeFileSync("scripts/species-list.json", JSON.stringify(res.rows, null, 1));
+const withImg = await db.query("SELECT COUNT(DISTINCT species_id) AS n FROM fish_species_images");
+console.log("species with any image row:", withImg.rows[0].n);
+const sample = await db.query("SELECT species_id, image_url FROM fish_species_images ORDER BY species_id LIMIT 5");
+console.log(JSON.stringify(sample.rows, null, 1));
+await db.close();

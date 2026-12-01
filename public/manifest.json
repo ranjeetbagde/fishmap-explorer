@@ -1,0 +1,21 @@
+{
+  "name": "FishMap India",
+  "short_name": "FishMap",
+  "description": "Crowdsourced Fishing Map of India. Discover approved angling spots and native fish species across Indian rivers, lakes, and reservoirs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/logo-mark.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
