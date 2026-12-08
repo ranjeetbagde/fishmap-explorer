@@ -68,15 +68,17 @@ The admin suite lives at `/bagde` (not `/admin`). Only users with the `admin`
 role can open it. There is no default password: set the admin password with
 `SEED_ADMIN_PASSWORD` before seeding, or update it directly in the database.
 
-## Assets not in git
+## Assets in git
 
-- `public/images/fish/*` — fish photos are fetched assets, not stored in git.
-  Regenerate them with `node scripts/download-fish-images.mjs` followed by
+- `public/images/fish/*` — fish photos (244) are stored in git, so a fresh
+  clone shows them. They can be regenerated with
+  `node scripts/download-fish-images.mjs` followed by
   `node scripts/import-fish-images.mjs` (sources: Wikimedia Commons,
   iNaturalist). The scripts and manifest in `scripts/` are in git.
 - Logo PNGs in `public/` (`logo-mark.png`, `logo-lockup.png`, `logo.png`,
-  `icon.png`) are generated assets. The SVG versions (`logo-mark.svg`,
-  `logo.svg`, `logo-horizontal.svg`, `favicon.svg`) are in git.
+  `icon.png`, `logo-icon.png`) are stored in git. The SVG versions
+  (`logo-mark.svg`, `logo.svg`, `logo-horizontal.svg`, `favicon.svg`) are
+  also in git.
 
 ## Project layout
 
