@@ -1,6 +1,8 @@
 import React from "react";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import Navbar from "@/components/Navbar";
+import { getCurrentUser } from "@/lib/auth";
 import {
   ShieldAlert,
   MapPin,
@@ -14,11 +16,19 @@ import {
 
 import FishMapLogo from "@/components/FishMapLogo";
 
-export default function AdminLayout({
+export default async function AdminLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  // Server-side gate: only admins and moderators may open any /bagde page.
+  // The admin API routes enforce requireAdmin() too; this keeps logged-out
+  // and non-admin users from even seeing the admin shell.
+  const user = await getCurrentUser();
+  if (!user || (user.role !== "admin" && user.role !== "moderator")) {
+    redirect("/login");
+  }
+
   const adminNav = [
     { href: "/bagde", label: "Overview", icon: BarChart3 },
     { href: "/bagde/spots", label: "Spots Moderation", icon: MapPin },

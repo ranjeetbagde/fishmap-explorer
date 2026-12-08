@@ -242,3 +242,26 @@ CREATE TABLE IF NOT EXISTS email_otps (
 
 CREATE INDEX IF NOT EXISTS idx_email_otps_email ON email_otps(email);
 CREATE INDEX IF NOT EXISTS idx_email_otps_expires ON email_otps(expires_at);
+
+-- Rate limiting counters (login brute-force protection, etc.)
+-- One row per key, e.g. `login:account:<email>` or `login:ip:<ip>`.
+CREATE TABLE IF NOT EXISTS rate_limits (
+  key TEXT PRIMARY KEY,
+  attempts INTEGER NOT NULL DEFAULT 0,
+  window_start TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT NOW(),
+  locked_until TIMESTAMP WITH TIME ZONE
+);
+
+CREATE INDEX IF NOT EXISTS idx_rate_limits_locked ON rate_limits(locked_until);
+
+-- Upload log (per-user upload quota: hourly count, total files, total size)
+CREATE TABLE IF NOT EXISTS upload_logs (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  file_name TEXT NOT NULL,
+  size_bytes INTEGER NOT NULL,
+  created_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_upload_logs_user ON upload_logs(user_id);
+CREATE INDEX IF NOT EXISTS idx_upload_logs_created ON upload_logs(created_at);

@@ -46,10 +46,12 @@ export async function requestSignupOtp(rawEmail: string): Promise<void> {
     throw new OtpError("Invalid email address", 400);
   }
 
-  // Email already registered?
+  // Email already registered? Return success without sending a code, so the
+  // response never reveals whether an email has an account. The user should
+  // sign in instead (the register page points them to login).
   const existing = await query("SELECT id FROM users WHERE LOWER(email) = LOWER($1)", [email]);
   if (existing.rows.length > 0) {
-    throw new OtpError("Email is already registered", 409);
+    return;
   }
 
   // Resend cooldown: one code per minute per email.

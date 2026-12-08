@@ -45,7 +45,7 @@ export async function createSessionToken(user: UserSession): Promise<string> {
   })
     .setProtectedHeader({ alg: "HS256" })
     .setIssuedAt()
-    .setExpirationTime("30d")
+    .setExpirationTime("7d")
     .sign(JWT_SECRET);
 }
 
