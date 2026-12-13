@@ -1,4 +1,9 @@
-# FishMap India
+# FishMap India — India Fish Species Map & Explorer
+
+**FishMap India** is an open-source, map-based explorer for the fish species
+of India: browse ~395 Indian freshwater and marine fish species, discover
+approved angling spots, and explore native fish across Indian rivers, lakes,
+reservoirs and coastlines on an interactive map.
 
 Crowdsourced fishing map of India — discover approved angling spots and native
 fish species across rivers, lakes, reservoirs and coastlines. Map-first web app:
@@ -6,6 +11,10 @@ opening it takes you straight to an interactive map with spot pins, species
 filters, place search and spot previews.
 
 Live: https://fishmap.bagdeenterprises.in
+
+Keywords: FishMap India, India fish species map, Indian fish explorer, fish
+species database India, Indian freshwater fish, Indian marine fish, fishing
+spots India, angling map India.
 
 ## Screenshots
 

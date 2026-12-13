@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { ExternalLink } from "lucide-react";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -62,6 +63,21 @@ export default function RootLayout({
     <html lang="en" className="h-full antialiased scroll-smooth">
       <body className="min-h-full flex flex-col bg-slate-50 text-slate-900 selection:bg-teal-700 selection:text-white">
         {children}
+        <footer className="w-full border-t border-slate-200 bg-white px-4 py-3 text-center text-xs text-slate-600">
+          <span>© FishMap India | Developed by BlockGenius Technology (A Unit of Bagde Enterprises)</span>{" "}
+          <span aria-hidden="true" className="text-slate-300">
+            |
+          </span>{" "}
+          <a
+            href="https://github.com/ranjeetbagde/fishmap-explorer"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-medium text-[#0F766E] hover:underline focus:outline-none focus:ring-2 focus:ring-teal-600 rounded"
+          >
+            GitHub
+            <ExternalLink className="w-3 h-3" aria-hidden="true" />
+          </a>
+        </footer>
       </body>
     </html>
   );
