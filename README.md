@@ -18,9 +18,9 @@ spots India, angling map India.
 
 ## Screenshots
 
-![FishMap homepage on desktop](docs/screenshots/screenshot-desktop.png)
+![FishMap India homepage on desktop](docs/screenshots/screenshot-desktop.png)
 
-![FishMap homepage on mobile](docs/screenshots/screenshot-mobile.png)
+![FishMap India homepage on mobile](docs/screenshots/screenshot-mobile.png)
 
 ## Stack
 

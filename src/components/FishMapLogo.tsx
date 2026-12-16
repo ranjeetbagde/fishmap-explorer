@@ -72,7 +72,7 @@ function StackedLockup({ width }: { width: number }) {
     /* eslint-disable-next-line @next/next/no-img-element */
     <img
       src="/logo-lockup.png"
-      alt="FishMap Explore"
+      alt="FishMap India"
       width={width}
       height="auto"
       draggable={false}
