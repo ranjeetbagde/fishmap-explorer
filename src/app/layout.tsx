@@ -69,7 +69,7 @@ export default function RootLayout({
             |
           </span>{" "}
           <a
-            href="https://github.com/ranjeetbagde/fishmap-explorer"
+            href="https://github.com/ranjeetbagde/fishmap-india"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-medium text-[#0F766E] hover:underline focus:outline-none focus:ring-2 focus:ring-teal-600 rounded"

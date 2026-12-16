@@ -35,8 +35,8 @@ spots India, angling map India.
 ## Run locally
 
 ```bash
-git clone https://github.com/ranjeetbagde/fishmap-explorer.git
-cd fishmap-explorer
+git clone https://github.com/ranjeetbagde/fishmap-india.git
+cd fishmap-india
 npm install
 cp .env.example .env.local
 # edit .env.local: set NEXT_PUBLIC_MAPTILER_API_KEY and AUTH_SECRET

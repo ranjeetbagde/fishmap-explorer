@@ -7,20 +7,21 @@ import React from "react";
  * 30 Nov 2026, replacing the pin-droplet v1).
  * Artwork is raster (AI-generated, white background removed to transparent):
  * - /logo-mark.png — mark only (fish + wave), transparent, 512x512
- * - /logo-lockup.png — full stacked lockup (mark + FishMap + EXPLORE), transparent
+ * - /logo-lockup.png — full stacked lockup (mark + FishMap + INDIA), transparent
  * The wordmark in the horizontal lockup is HTML text (crisp at any size);
- * the stacked lockup uses the full lockup image. No "INDIA" anywhere,
- * no white background box behind the logo.
+ * the stacked lockup uses the full lockup image. Wordmark reads
+ * "FishMap / INDIA" everywhere (user decision 16 Dec 2026, replacing the
+ * earlier EXPLORE lockup). No white background box behind the logo.
  */
 
 const DARK_TEAL = "#0C3B4D";
 const FONT =
   '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 
-/** Horizontal lockup for headers: mark image + FishMap / EXPLORE text. */
+/** Horizontal lockup for headers: mark image + FishMap / INDIA text. */
 function HorizontalLockup({ height }: { height: number }) {
   const fishSize = height === 30 ? 16 : 20;
-  const exploreSize = height === 30 ? 7 : 8;
+  const indiaSize = height === 30 ? 7 : 8;
   return (
     <span
       className="inline-flex items-center select-none"
@@ -52,14 +53,14 @@ function HorizontalLockup({ height }: { height: number }) {
         </span>
         <span
           style={{
-            fontSize: exploreSize,
+            fontSize: indiaSize,
             fontWeight: 600,
-            letterSpacing: "0.42em",
+            letterSpacing: "0.62em",
             color: DARK_TEAL,
             lineHeight: 1.4,
           }}
         >
-          EXPLORE
+          INDIA
         </span>
       </span>
     </span>
