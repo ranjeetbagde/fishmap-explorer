@@ -2,8 +2,16 @@ import type { Metadata, Viewport } from "next";
 import { ExternalLink } from "lucide-react";
 import "./globals.css";
 
+const SITE_URL = "https://fishmap.bagdeenterprises.in";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://fishmap.in"),
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true },
+  },
   title: {
     default: "FishMap India | Crowdsourced Fishing Map of India",
     template: "%s | FishMap India",
@@ -32,7 +40,7 @@ export const metadata: Metadata = {
     title: "FishMap India | Crowdsourced Fishing Map of India",
     description:
       "Interactive map of approved fishing spots and native fish species across Indian rivers and lakes.",
-    url: "https://fishmap.in",
+    url: SITE_URL,
     siteName: "FishMap India",
     images: [
       {
@@ -45,6 +53,37 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "FishMap India | Crowdsourced Fishing Map of India",
+    description:
+      "Interactive map of approved fishing spots and native fish species across Indian rivers and lakes.",
+    images: ["/logo.png"],
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "FishMap India",
+      description:
+        "Crowdsourced fishing map of India — approved angling spots and native fish species across rivers, lakes, reservoirs and coastlines.",
+      inLanguage: "en-IN",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "BlockGenius Technology",
+      url: "https://bagdeenterprises.in",
+      logo: `${SITE_URL}/logo.png`,
+      founder: { "@type": "Person", name: "Ranjeet Bagde" },
+    },
+  ],
 };
 
 export const viewport: Viewport = {
@@ -62,6 +101,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased scroll-smooth">
       <body className="min-h-full flex flex-col bg-slate-50 text-slate-900 selection:bg-teal-700 selection:text-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
         <footer className="w-full border-t border-slate-200 bg-white px-4 py-3 text-center text-xs text-slate-600">
           <span>© FishMap India | Developed by BlockGenius Technology (A Unit of Bagde Enterprises)</span>{" "}
